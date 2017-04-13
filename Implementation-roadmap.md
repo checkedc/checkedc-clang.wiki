@@ -5,4 +5,15 @@ If you are familiar with C, you will know this is a big challenge.  Each one of 
 We are taking an iterative implementation approach instead.  Our initial goal is to implement a subset of the Checked C extension that we hope programmers will find useful.  We will than expand the parts of the extension that are implemented and the extension design and implementation based on feedback and experience.
 
 Here is what is in the initial subset:
+* New `ptr` and `array_ptr` pointer types, and new `checked' array types.
+* Struct members with bounds.
+* Inline bounds declarations.
+* Bounds-safe interface annotations.
+* New cast operators
+* Checked blocks, including a top-level pragma (these ensure that code is only using checked pointers and arrays.)
+* Bundled blocks
+* A `dynamic_check` operator (for cases where the limits of static checking are reached).
+
+
+
 
