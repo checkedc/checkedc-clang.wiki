@@ -40,15 +40,7 @@ roughly the order below.   In that order, they provides an increasing amount of 
 | | | Allows researchers to assess initial runtime cost|
 |Static checking|Check bounds declarations are valid|Ensures bounds declarations are correct.|
 
-The work for each work stram includes more than just implementing features in the compiler.  For a feature to be useful, it has to work reliably and correctly in all the various contexts in which it might be used.  This means writing tests for|New `ptr` and `array_ptr` pointer types, and new `checked` array types.|
-|Checked null-terminated pointers.|
-|Struct members with bounds.|
-|Inline bounds declarations.|
-|Bounds-safe interface annotations.|
-|New cast operators.|
-|Checked blocks, including a top-level pragma|
-|Bundled blocks.|
-|A `dynamic_check` operator.|
+The work for each work stram includes more than just implementing features in the compiler.  For a feature to be useful, it has to work reliably and correctly in all the various contexts in which it might be used.  This means writing tests for
 the feature, as well as modifying benchmarks and real-world code to use the feature as part of testing.   It is our
 experience that testing and converting code is taking at least twice as long as implementing features..
 
