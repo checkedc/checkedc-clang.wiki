@@ -26,10 +26,10 @@ The language features are divided into features in the version 1 subset and feat
 
 Checked blocks and the top-level pragma for checked blocks ensure that code is only using checked pointer arrays.  The `dynamic_check` operator is for cases where the limits of static checking in Checked C have been reached.
 
-# Milestones for Version 1 Implementation
+# Work streams for Version 1 Implementation
 
-The compiler implementation work is divided into milestones, each of which provides an increasing amount of value
-to programmers seeking to write secure and reliable C code:
+The compiler implementation work is divided into several somewhat-dependent work streams.  We plan to complete them in 
+roughly the order below.   In that order, they provides an increasing amount of value to programmers seeking to write secure and reliable C code:
 
 |Name          |Description|Value|
 |--------------|-----------|------|
@@ -40,7 +40,7 @@ to programmers seeking to write secure and reliable C code:
 | | | Allows researchers to assess initial runtime cost|
 |Static checking|Check bounds declarations are valid|Ensures bounds declarations are correct.|
 
-The work for each milestones includes more than just implementing features in the compiler.  For a feature to be useful, it has to work reliably and correctly in all the various contexts in which it might be used.  This means writing tests for|New `ptr` and `array_ptr` pointer types, and new `checked` array types.|
+The work for each work stram includes more than just implementing features in the compiler.  For a feature to be useful, it has to work reliably and correctly in all the various contexts in which it might be used.  This means writing tests for|New `ptr` and `array_ptr` pointer types, and new `checked` array types.|
 |Checked null-terminated pointers.|
 |Struct members with bounds.|
 |Inline bounds declarations.|
@@ -54,10 +54,10 @@ experience that testing and converting code is taking at least twice as long as 
 
 # Status
 
-## Syntax milestone
+## Syntax work stream
 
-This milestone covers parsing and typechecking new language features, as well as some additional semantic analysis.
-For a detailed list of work items, see the [Syntax milestone](https://github.com/Microsoft/checkedc-clang/milestone/5).
+This work stream covers parsing and typechecking new language features, as well as some additional semantic analysis.
+For a detailed list of work items, see the [Syntax work milesonte](https://github.com/Microsoft/checkedc-clang/milestone/5).
 
 |Language feature|Status|
 |-------|------|
@@ -65,12 +65,30 @@ For a detailed list of work items, see the [Syntax milestone](https://github.com
 |Checked null-terminated pointers.|Not started - needs design|
 |Struct members with bounds.|Complete|
 |Inline bounds declarations.|Complete|
-|Bounds-safe interface annotations.|Complete||
+|Parsing relative alignment clauses|Complete|
+|Bounds-safe interface annotations.|Complete|
 |New cast operators.|In-progress|
 |Checked blocks, including a top-level pragma|Almost complete|
 |Bundled blocks.|Not started|
 |A `dynamic_check` operator.|Complete|
+|Checking redeclarations|Complete|
 
+## Runtime checking work stream
+
+|Language feature|Status|
+|----------------|------|
+|Insertion of null checks at memory accesses|Complete|
+|Insertion of null checks for pointer arithmetic|Not started|
+|Infer bounds for simple expressions|In-progress: still need to handle function calls and compound literals|
+|Handle side-effects that affect bounds|Not started|
+|Insertion of bounds checks|Complete except for expressions that need bounds inference|
+|Dynamic_bounds_cast operator checks|Not started|
+|Checking pointer arithmetic for overflow|Not started - not clear if it should be postponed for now}
+
+|Additional features|Status|
+|-------------------|------|
+|Test checking implementation by modifying existing code|In-progress|
+|Automated testing, including running modified programs|In-progress|
 
 
 
