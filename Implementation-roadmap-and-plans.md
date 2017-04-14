@@ -57,7 +57,7 @@ experience that testing and converting code is taking at least twice as long as 
 ## Syntax work stream
 
 This work stream covers parsing and typechecking new language features, as well as some additional semantic analysis.
-For a detailed list of work items, see the [Syntax work stream milestone](https://github.com/Microsoft/checkedc-clang/milestone/5).
+For a list of work items, see the [Syntax work stream milestone](https://github.com/Microsoft/checkedc-clang/milestone/5).
 
 |Language feature|Status|
 |-------|------|
@@ -75,6 +75,8 @@ For a detailed list of work items, see the [Syntax work stream milestone](https:
 
 ## Runtime checking work stream
 
+For a list of work items, see the [Syntax work stream milestone](https://github.com/Microsoft/checkedc-clang/milestone/11).
+
 |Language feature|Status|
 |----------------|------|
 |Insertion of null checks at memory accesses|Complete|
@@ -90,6 +92,16 @@ For a detailed list of work items, see the [Syntax work stream milestone](https:
 |Test checking implementation by modifying existing code|In-progress|
 |Automated testing, including running modified programs|In-progress|
 
+## Static checking work stream
+
+This work stream involves checking the correctness of bounds declarations and checking that
+static requirements on cast operations are met.
+
+This work will be done in three stages:
+- Simple static checking: this will rely in checking that normalized bounds expressions are syntactically equivalent,
+as well checking equivalence of bounds expression using facts about equality of variables and expressions.  For a list of work items, see the [simple static checking milestone](https://github.com/Microsoft/checkedc-clang/milestone/3).
+- Checking structures: this will extend simple static checking to lvalue expressions with structure types that have member bounds declaration. The lvalue expressions include variables and dereference expressions.  For a list of work items, see the [structure static checking](https://github.com/Microsoft/checkedc-clang/milestone/2).
+- Subrange: extend static checking to allow narrowing of bounds ranges by taking into account relational properties of variables and expressions.   
 
 
 
