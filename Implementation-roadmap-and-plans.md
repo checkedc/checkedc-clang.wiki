@@ -57,17 +57,21 @@ experience that testing and converting code is taking at least twice as long as 
 ## Syntax milestone
 
 This milestone covers parsing and typechecking new language features, as well as some additional semantic analysis.
+For a detailed list of work items, see the [Syntax milestone](https://github.com/Microsoft/checkedc-clang/milestone/5).
 
-|Feature|Status|Work items|
-|New `ptr` and `array_ptr` pointer types, and new `checked` array types.|Complete||
-|Checked null-terminated pointers.|Not started|Not started||
-|Struct members with bounds.|Complete||
-|Inline bounds declarations.|Complete||
+|Language feature|Status|
+|-------|------|
+|New `ptr` and `array_ptr` pointer types, and new `checked` array types.|Complete|
+|Checked null-terminated pointers.|Not started - needs design|
+|Struct members with bounds.|Complete|
+|Inline bounds declarations.|Complete|
 |Bounds-safe interface annotations.|Complete||
-|New cast operators.|In-progress|In-progress||
-|Checked blocks, including a top-level pragma|Done|Mostly complete||
-|Bundled blocks.|Not started||
-|A `dynamic_check` operator.|Complete||
+|New cast operators.|In-progress|
+|Checked blocks, including a top-level pragma|Almost complete|
+|Bundled blocks.|Not started|
+|A `dynamic_check` operator.|Complete|
+
+
 
 
 
