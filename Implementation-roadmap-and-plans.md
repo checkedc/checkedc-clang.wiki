@@ -12,17 +12,9 @@ The language features are divided into features in the version 1 subset and feat
 
 |Version 1 language features|
 |-------------------------------------------------------------------------|
-|New `ptr` and `array_ptr` pointer types, and new `checked` array types.|
-|Checked null terminated pointers.|
-|Struct members with bounds.|
-|Inline bounds declarations.|
-|Bounds-safe interface annotations.|
-|New cast operators.|
-|Checked blocks, including a top-level pragma|
-|Bundled blocks.|
-|A `dynamic_check` operator.|
 
-|Post-version 1 language features|
+
+|Post-Version 1 language features|
 |--------------------------------|
 |Ensuring initialization of heap-allocated data or stack-allocated arrays.|
 |Checking initialization of local variables in a flow-sensitive fashion.|
@@ -34,9 +26,48 @@ The language features are divided into features in the version 1 subset and feat
 
 Checked blocks and the top-level pragma for checked blocks ensure that code is only using checked pointer arrays.  The `dynamic_check` operator is for cases where the limits of static checking in Checked C have been reached.
 
+# Milestones for Version 1 Implementation
 
+The compiler implementation work is divided into milestones, each of which provides an increasing amount of value
+to programmers seeking to write secure and reliable C code:
 
+|Name          |Description|Value|
+|--------------|-----------|------|
+|Syntax|Parsing and typechecking of Version 1 language features| Ptr values cannot be misused.|
+| | |Better documentation of code.|
+| | |Allows researchers to determine extent of code changes needed|
+|Dynamic checking|Null checks and bounds checks implemented|Guards against out-of-bounds memory access (provided bounds declarations are correct)|
+| | | Allows researchers to assess initial runtime cost|
+|Static checking|Check bounds declarations are valid|Ensures bounds declarations are correct.|
 
+The work for each milestones includes more than just implementing features in the compiler.  For a feature to be useful, it has to work reliably and correctly in all the various contexts in which it might be used.  This means writing tests for|New `ptr` and `array_ptr` pointer types, and new `checked` array types.|
+|Checked null-terminated pointers.|
+|Struct members with bounds.|
+|Inline bounds declarations.|
+|Bounds-safe interface annotations.|
+|New cast operators.|
+|Checked blocks, including a top-level pragma|
+|Bundled blocks.|
+|A `dynamic_check` operator.|
+the feature, as well as modifying benchmarks and real-world code to use the feature as part of testing.   It is our
+experience that testing and converting code is taking at least twice as long as implementing features..
+
+# Status
+
+## Syntax milestone
+
+This milestone covers parsing and typechecking new language features, as well as some additional semantic analysis.
+
+|Feature|Status|Work items|
+|New `ptr` and `array_ptr` pointer types, and new `checked` array types.|Complete||
+|Checked null-terminated pointers.|Not started|Not started||
+|Struct members with bounds.|Complete||
+|Inline bounds declarations.|Complete||
+|Bounds-safe interface annotations.|Complete||
+|New cast operators.|In-progress|In-progress||
+|Checked blocks, including a top-level pragma|Done|Mostly complete||
+|Bundled blocks.|Not started||
+|A `dynamic_check` operator.|Complete||
 
 
 
