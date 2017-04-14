@@ -67,7 +67,7 @@ For a list of work items, see the [Syntax work stream milestone](https://github.
 
 ## Runtime checking work stream
 
-For a list of work items, see the [Syntax work stream milestone](https://github.com/Microsoft/checkedc-clang/milestone/11).
+For a list of work items, see the [runtime checking work stream milestone](https://github.com/Microsoft/checkedc-clang/milestone/11).
 
 |Language feature|Status|
 |----------------|------|
