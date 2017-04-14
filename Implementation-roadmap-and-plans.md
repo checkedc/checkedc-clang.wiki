@@ -57,7 +57,7 @@ experience that testing and converting code is taking at least twice as long as 
 ## Syntax work stream
 
 This work stream covers parsing and typechecking new language features, as well as some additional semantic analysis.
-For a detailed list of work items, see the [Syntax work milesonte](https://github.com/Microsoft/checkedc-clang/milestone/5).
+For a detailed list of work items, see the [Syntax work stream milestone](https://github.com/Microsoft/checkedc-clang/milestone/5).
 
 |Language feature|Status|
 |-------|------|
