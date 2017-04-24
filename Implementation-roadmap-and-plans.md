@@ -11,8 +11,25 @@ We are taking an iterative implementation approach instead.  Our initial goal is
 The language features are divided into features in the version 1 subset and features not in the subset.
 
 |Version 1 language features|
-|-------------------------------------------------------------------------|
-
+|---------------------------|
+|`ptr` type                 |
+|`array_ptr` type           |
+|`checked` array type       |
+|In-line bounds declarations |
+|Bounds-safe interfaces      |
+|Function types with bounds-safe interfaces
+|Checking of redeclarations  |
+|Expression bounds inference | 
+|Insertion of bounds checks  |
+|Insertion of null checks    |
+|Checking correctness of bounds declarations |
+|Relative alignment of bounds declarations |
+|Checked blocks              |
+|Bundled blocks              |
+|New cast operators          |
+|Null-terminated arrays      
+|Restrict taking addresses of variables used in bounds       |
+|Restrict taking addresses of members used in member bounds  | 
 
 |Post-Version 1 language features|
 |--------------------------------|
