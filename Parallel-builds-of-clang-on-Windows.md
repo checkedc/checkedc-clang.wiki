@@ -6,6 +6,8 @@ Here are recommended settings for parallel builds of clang/LLVM using msbuild.  
 ```
 msbuild /p:CL_CPUCount=6 /m
 ```
+If you are building form the Visual Studio IDE, in VS 2015 go to _Debug->Options->Projects and Solutions->VC++ Project Solutions_ and set the `Maximum Number of concurrent C++ compilations` to 6.  This setting in the IDE corresponds to the `CL_CPUCount` variable in msbuild.  By default, 0 causes it to be the number of available CPU cores on your machine, which is too much.
+
 `CL_MPCount` is a build variable that [controls](https://blogs.msdn.microsoft.com/visualstudio/2010/03/07/tuning-c-build-parallelism-in-vs2010/) the number of parallel compilations launched by the cl C++ compiler driver. We recommend setting it to 4 or 6, if you have at least 1 GByte of memory per CPU core on your machine.   If you have less than 1 GByte of memory per CPU core (or a lot more memory than that), you should it to _Total amount of memory on your machine_ / _(# cores * 256 Mbytes)_.  We recommend also using the `/m` switch (short for `/maxcpucount`), which will cause msbuild to try to create one build task per core.
 
 If you find these are setting are not working well, read the details to figure what to do next.  Note that parallel builds of debug builds of LLLVM bottleneck on LLVM table generation, which is very slow in debug builds (this is [Amdahl's law](https://en.wikipedia.org/wiki/Amdahl%27s_law) in action).
