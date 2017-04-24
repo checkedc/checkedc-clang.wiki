@@ -16,20 +16,23 @@ The language features are divided into features in the version 1 subset and feat
 |`array_ptr` type           |
 |`checked` array type       |
 |In-line bounds declarations |
+|Relative alignment for bounds declarations|
 |Bounds-safe interfaces      |
 |Function types with bounds-safe interfaces
 |Checking of redeclarations  |
+|Checked blocks and pragmas for checked blocks|
+|Bundled blocks|
+|Dynamic check operator      |
 |Expression bounds inference | 
 |Insertion of bounds checks  |
 |Insertion of null checks    |
-|Checking correctness of bounds declarations |
-|Relative alignment of bounds declarations |
-|Checked blocks              |
-|Bundled blocks              |
 |New cast operators          |
-|Null-terminated arrays      
+|Null-terminated arrays      |
+|Checking correctness of bounds declarations|
 |Restrict taking addresses of variables used in bounds       |
 |Restrict taking addresses of members used in member bounds  | 
+
+Checked blocks and the top-level pragma for checked blocks ensure that code is only using checked pointer arrays.  The `dynamic_check` operator is for cases where the limits of static checking in Checked C have been reached
 
 |Post-Version 1 language features|
 |--------------------------------|
@@ -41,7 +44,6 @@ The language features are divided into features in the version 1 subset and feat
 |Pointers directly to array_ptrs (this leads to issues with aliasing).|
 |Checked for undefined order of evaluation issues.|
 
-Checked blocks and the top-level pragma for checked blocks ensure that code is only using checked pointer arrays.  The `dynamic_check` operator is for cases where the limits of static checking in Checked C have been reached.
 
 # Work streams for Version 1 Implementation
 
