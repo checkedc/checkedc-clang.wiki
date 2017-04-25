@@ -1,6 +1,6 @@
 # Summary
 
-We have found that it is easy to end up with too much build parallelism in Windows when using msbuild or Visual Studio to build clang or LLVM (see issue [#268](https://github.com/Microsoft/checkedc-clang/issues/268)).  This can lead to virtual memory paging, which can slow down your clang or LLVM build by a factor of 2 to 3.  You can avoid these problems by passing additional flags to msbuild or changing the settings in Visual Studio. 
+We have found that it is easy to end up with too much build parallelism in Windows when using msbuild or Visual Studio to build clang or LLVM (see issue [#268](https://github.com/Microsoft/checkedc-clang/issues/268)).  This can lead to virtual memory paging, which can slow down your clang or LLVM build by a factor of 2 to 3.  You can avoid these problems by passing additional flags to msbuild or changing settings in Visual Studio. 
 
 If you find the settings below not working well, read the Details section to figure what to do next.
 Note that parallel builds of debug builds of LLVM bottleneck on LLVM table generation, which is very slow in debug builds (this is [Amdahl's law](https://en.wikipedia.org/wiki/Amdahl%27s_law) in action). 
