@@ -4,7 +4,7 @@ Our goal is to give programmers a compiler they can use to try out the Checked C
 
 If you are familiar with C, you will know this is a big challenge.  Each one of these kinds of errors needs language extensions or language requirements to address them.  That leads to compiler implementation work.  If we tried to do the implementation all at once, it would be a long time before a compiler is ready.   We would also not have the opportunity to gather feedback from programmers to improve the language extension design..
 
-We are taking an iterative implementation approach instead.  Our initial goal is to implement a subset of the Checked C extension that we hope programmers will find useful.  We will than expand the parts of the extension that are implemented and the extension design and implementation based on feedback and experience.  
+We are taking an iterative implementation approach instead.  Our initial goal is to implement a subset of the Checked C extension that we hope programmers will find useful.  We will than expand the parts of the extension that are implemented and improve the extension design and implementation based on feedback and experience.  
 
 # Language subset 
 
