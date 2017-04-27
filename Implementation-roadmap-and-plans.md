@@ -1,8 +1,8 @@
 # An iterative approach
 
-Our goal is to give programmers a compiler that they can use to try out the Checked C extension on their code.   We want to let programmers write reliable and secure C code where uninitialized data accesses, null pointer dereferences, out-of-bounds memory accesses, and pointer arithmetic overflow are detected or prevented.  By detected, we mean detected at runtime.  By prevented, we mean showing that checked code is free of these errors.  This is assuming that unchecked code does not misbehave and that checked code does memory allocation and type-casting properly.  We want to let programmers convert existing code incrementally in a backward compatible fashion to be checked: the checked code should continue to interoperate with unchecked code and  it should require no or minimal data layout changes.
+Our goal is to give programmers a compiler they can use to try out the Checked C extension.  We want to let programmers write reliable and secure C code where uninitialized data accesses, null pointer dereferences, out-of-bounds memory accesses, and pointer arithmetic overflow are detected or prevented.  By detected, we mean detected at runtime.  By prevented, we mean showing that checked code is free of these errors.  This is assuming that unchecked code does not misbehave and that checked code does memory allocation and type-casting properly.  We want to let programmers convert existing code incrementally in a backward compatible fashion to be checked: the checked code should continue to interoperate with unchecked code and  it should require no or minimal data layout changes.
 
-If you are familiar with C, you will know this is a big challenge.  Each one of these kinds of errors needs language extensions or language requirements to address them.  That leads to compiler implementation work.  If we tried to do the implementation all at once, it would be a long time before a compiler is ready.  It would also mean that there would be a good chance that some of the language design choices turn out not be the best choices because we would not have had along the way.
+If you are familiar with C, you will know this is a big challenge.  Each one of these kinds of errors needs language extensions or language requirements to address them.  That leads to compiler implementation work.  If we tried to do the implementation all at once, it would be a long time before a compiler is ready.   We would also not have the opportunity to gather feedback from programmers to improve the language extension design..
 
 We are taking an iterative implementation approach instead.  Our initial goal is to implement a subset of the Checked C extension that we hope programmers will find useful.  We will than expand the parts of the extension that are implemented and the extension design and implementation based on feedback and experience.  
 
@@ -29,8 +29,8 @@ The language features are divided into features in the version 1 subset and feat
 |New cast operators          |
 |Null-terminated arrays      |
 |Checking correctness of bounds declarations|
-|Restrict taking addresses of variables used in bounds       |
-|Restrict taking addresses of members used in member bounds  | 
+|Restrict taking addresses of variables used in bounds     |
+|Restrict taking addresses of members used in member bounds| 
 
 Checked blocks and the top-level pragma for checked blocks ensure that code is only using checked pointer arrays.  The `dynamic_check` operator is for cases where the limits of static checking in Checked C have been reached
 
@@ -61,7 +61,7 @@ roughly the order below.   In that order, they provides an increasing amount of 
 
 The work for each work stram includes more than just implementing features in the compiler.  For a feature to be useful, it has to work reliably and correctly in all the various contexts in which it might be used.  This means writing tests for
 the feature, as well as modifying benchmarks and real-world code to use the feature as part of testing.   It is our
-experience that testing and converting code is taking at least twice as long as implementing features..
+experience that testing and converting code is taking about twice as long as implementing compiler features.
 
 # Status
 
@@ -78,7 +78,7 @@ For a list of work items, see the [Syntax work stream milestone](https://github.
 |Inline bounds declarations.|Complete|
 |Parsing relative alignment clauses|Complete|
 |Bounds-safe interface annotations.|Complete|
-|New cast operators.|In-progress|
+|New cast operators.|Complete|
 |Checked blocks, including a top-level pragma|Almost complete|
 |Bundled blocks.|Not started|
 |A `dynamic_check` operator.|Complete|
