@@ -48,7 +48,7 @@ Checked blocks and the top-level pragma for checked blocks ensure that code is o
 # Work streams for Version 1 Implementation
 
 The compiler implementation work is divided into several somewhat-dependent work streams.  We plan to complete them in 
-roughly the order below.   In that order, they provides an increasing amount of value to programmers seeking to write secure and reliable C code:
+roughly the order below.   In that order, they provide an increasing amount of value to programmers seeking to write secure and reliable C code:
 
 |Name          |Description|Value|
 |--------------|-----------|------|
