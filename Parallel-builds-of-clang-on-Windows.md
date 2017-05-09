@@ -10,7 +10,7 @@ Note that parallel builds of debug builds of LLVM bottleneck on LLVM table gener
 
 Here are recommended settings for parallel builds of clang/LLVM using msbuild.  These seem to provide a good trade-off between parallelism and memory usage.
 ```
-msbuild /p:CL_CPUCount=6 /m
+msbuild /p:CL_MPCount=6 /m
 ```
 
 ## Visual Studio IDE
@@ -43,6 +43,6 @@ We need to make a trade-off: it seems better to set the build system parallelism
 
 We have found that limiting the number of parallel C compiler processes spawned by the C++ compiler driver to 4 to 6 and setting the build system parallelism to the number of cores seems to achieve this.  This is given 1 GB physical memory/core (166 MByte to 256 MBytes of memory/C++ compiler process).  For 6 processes, you can do this by adding the following options to MSBuild:
 ```
-msbuild /p:CL_CPUCount=6 /m
+msbuild /p:CL_MPCount=6 /m
 ```
 If you have less memory per core, you'll need to reduce the amount of build parallelism accordingly.  We would suggest reducing the number of parallel C compiler launches.
