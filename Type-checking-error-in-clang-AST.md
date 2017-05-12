@@ -99,7 +99,7 @@ And the resulting AST looks like this
 | |       `-DeclRefExpr 0x1fbf2933988 <col:5> 'struct S':'struct S' lvalue Var 0x1fbf2933590 's' 'struct S':'struct S'
 ````
 
-Note that even though the compiler exited with an error, the constructed AST has** MemberExpr to be an lvalue**. It's also worth noting that that clang tried to fix the error in MemberExpr (->arr).
+Note that even though the compiler exited with an error, the constructed AST has **MemberExpr to be an lvalue**. It's also worth noting that that clang tried to fix the error in MemberExpr (->arr).
 
 ### Investigation
 
