@@ -13,34 +13,11 @@ Dumping the AST is functionality that is exposed when the driver is in `-cc1` mo
 So to dump your AST for a real program:
 1. Get the command line used to compile the real program.   This can be obtained from your build system in a build-system specific way.  Most build systems let you log the set of build commands that would be executed, dumping the commands to standard output or a file.
 2. Try to narrow the compiler command line down to the specific compiland in question (for example, just compile the file or files that contain the functions in question).   You will be happy to not have to wade through the extra information.
-3. Invoke the compiler command line, adding `-###` to it and dumping the output to another log file.
+3. Invoke the compiler command line, adding `-###` to it and dumping the output to another log file.   Depending on your shell, you may need to quote it: `'-###'`.
 4. Find the actual clang command and copy it to a separate script file (yes, you can just cut-and-paste the command and edit it, but the command-line is usually long enough that you'll save time and avoid errors by just creating script).
-5. Add `-ast-dump` to the command-line in the script.
+5. The actual clang command will already include `-cc1`'.  Just add `-ast-dump` to the command-line in the script.
 
 
 
 
 
-
-
-
-
- One such piece of functionality is the ability to dump the compiler AST.
-
-This additional functionality is available when 
-The compiler driver can be put in the `-cc1` mode by passing the `-cc1` flag:
-
-
-This exposes a flag that allows ASTs to be dumped: `-ast-dump`.  This dumps the AST produced by the clang front-end, before LLVM IR code generation:
-```
-clang -cc1 -ast-dump
-```
-However, 
-which exposes a flag that allows ASTs to be dumped `-ast-dump`.
- This functionality can be accessed by putting the compiler driver in `-cc1`
-
-The ability  One such piece of functionality is the ability to dump the AST produced 
-
-
-One such useful piece of functionality is a flag that allows the AST produced by the clang front-end to be dumped.
- Clang has a flag that allows ASTs to be dumped: `-ast-dump`.  This flag is available when the compiler driver is in `-cc1` mode.  
