@@ -60,7 +60,7 @@ To update, you probably want to do the following:
 These instructions also work for any non-forked llvm git repositories you may have, such as `compiler-rt`, `libcxx`, `clang-tools-extra` and `lldb`. We do not maintain repositories for these projects, and we don't commit changes, so you don't have to do anything about master.
 
 Sam Elliott passively maintains some repositories with `baseline` branches. There's no guarantee they'll be correct or work, but they are here, and if you email him, he might update them.
-- https://github.com/lenary/clang-tools-extra
-- https://github.com/lenary/lldb
-- https://github.com/lenary/compiler-rt
-- https://github.com/lenary/libcxx
+- https://github.com/lenary/clang-tools-extra (goes into `tools/extra` in your clang checkout)
+- https://github.com/lenary/lldb (goes into `tools/lldb` in your llvm checkout)
+- https://github.com/lenary/libcxx (goes into `projects/libcxx` in your llvm checkout)
+- https://github.com/lenary/compiler-rt (goes into `projects/compiler-rt` in your llvm checkout, needs libcxx on mac)
