@@ -27,11 +27,12 @@ Firstly, connect the svn info to your git repo (like adding a git remote, this y
 Of course, the `<GITHUB_PROJECT>` is also not the same. Clang's is `clang`, LLVM's is `llvm`. There's a list here: https://github.com/llvm-mirror
 
 ```
-# To connect and pull down the svn id information (do only once)
-$ git svn init https://llvm.org/svn/llvm-project/<PROJECT>/trunk
-$ git config svn-remote.svn.fetch :refs/remotes/origin/master
 # To connect to the canonical LLVM Repo
 $ git remote add llvm-mirror https://github.com/llvm-mirror/<GITHUB_PROJECT>.git
+
+# To connect and pull down the svn id information (do only once)
+$ git svn init https://llvm.org/svn/llvm-project/<PROJECT>/trunk
+$ git config svn-remote.svn.fetch :refs/remotes/llvm-mirror/master
 ```
 
 Then, like running `git fetch` to download commits (without merging), you do the same with git svn when you want to work out more info:
@@ -57,5 +58,4 @@ To update, you probably want to do the following:
 ### Other Repositories
 
 These instructions also work for any non-forked llvm git repositories you may have, such as `compiler-rt`, `libcxx`, `clang-tools-extra` and `lldb`. We do not maintain repositories for these projects, and we don't commit changes, so you don't have to do anything about master.
-
 
