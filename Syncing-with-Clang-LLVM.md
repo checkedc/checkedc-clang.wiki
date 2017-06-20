@@ -49,7 +49,7 @@ To update, you probably want to do the following:
 - Choose a SVN Revision, `<NEW-ID>`
 - In each repository:
   - Fetch using the two commands above
-  - Merge up to the commit id returned by `git svn find-rev -B r<NEW-ID>` into `baseline`
+  - Merge up to the commit id returned by `git svn find-rev -B r<NEW-ID>` into `baseline`. If you use `git merge --ff <COMMIT>` then git will error if it has to create a merge commit, which is the behaviour we want.
   - Merge `baseline` into `master` (this will conflict and may take a lot to resolve, you can do this on a branch).
 - Check everything still builds correctly.
 - In each repository:
@@ -59,3 +59,8 @@ To update, you probably want to do the following:
 
 These instructions also work for any non-forked llvm git repositories you may have, such as `compiler-rt`, `libcxx`, `clang-tools-extra` and `lldb`. We do not maintain repositories for these projects, and we don't commit changes, so you don't have to do anything about master.
 
+Sam Elliott passively maintains some repositories with `baseline` branches. There's no guarantee they'll be correct or work, but they are here, and if you email him, he might update them.
+- https://github.com/lenary/clang-tools-extra
+- https://github.com/lenary/lldb
+- https://github.com/lenary/compiler-rt
+- https://github.com/lenary/libcxx
