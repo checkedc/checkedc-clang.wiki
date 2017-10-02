@@ -73,7 +73,7 @@ For a list of work items, see the [Syntax work stream milestone](https://github.
 |Language feature|Status|
 |-------|------|
 |New `ptr` and `array_ptr` pointer types, and new `checked` array types.|Complete|
-|Checked null-terminated pointers.|Types and operators design.  Still need to describe static checking|
+|Checked null-terminated pointers.|Design of types and operators is complete.  Still need to describe static checking|
 |Struct members with bounds.|Complete|
 |Inline bounds declarations.|Complete|
 |Parsing relative alignment clauses|Complete|
@@ -92,16 +92,16 @@ For a list of work items, see the [runtime checking work stream milestone](https
 |----------------|------|
 |Insertion of null checks at memory accesses|Complete|
 |Insertion of null checks for pointer arithmetic|Not started|
-|Infer bounds for simple expressions|In-progress: still need to handle function calls and compound literals|
+|Infer bounds for simple expressions|In-progress: still need to handle current_expr_value, compound literals, and a few corner cases|
 |Handle side-effects that affect bounds|Not started|
 |Insertion of bounds checks|Complete except for expressions that need bounds inference|
-|Dynamic_bounds_cast operator checks|Not started|
+|Dynamic_bounds_cast operator checks|Complete|
 |Checking pointer arithmetic for overflow|Not started - not clear if it should be postponed for now}
 
 |Additional features|Status|
 |-------------------|------|
 |Test checking implementation by modifying existing code|In-progress|
-|Automated testing, including running modified programs|In-progress|
+|Automated testing, including running modified programs|Complete|
 
 ## Static checking work stream
 
