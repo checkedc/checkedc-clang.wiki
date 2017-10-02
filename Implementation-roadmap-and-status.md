@@ -59,7 +59,7 @@ roughly the order below.   In that order, they provide an increasing amount of v
 | | | Allows researchers to assess initial runtime cost|
 |Static checking|Check bounds declarations are valid|Ensures bounds declarations are correct.|
 
-The work for each work stram includes more than just implementing features in the compiler.  For a feature to be useful, it has to work reliably and correctly in all the various contexts in which it might be used.  This means writing tests for
+The work for each work stream includes more than just implementing features in the compiler.  For a feature to be useful, it has to work reliably and correctly in all the various contexts in which it might be used.  This means writing tests for
 the feature, as well as modifying benchmarks and real-world code to use the feature as part of testing.   It is our
 experience that testing and converting code is taking about twice as long as implementing compiler features.
 
