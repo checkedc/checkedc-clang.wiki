@@ -73,7 +73,7 @@ For a list of work items, see the [Syntax work stream milestone](https://github.
 |Language feature|Status|
 |-------|------|
 |New `ptr` and `array_ptr` pointer types, and new `checked` array types.|Complete|
-|Checked null-terminated pointers.|Not started - needs design|
+|Checked null-terminated pointers.|Types and operators design.  Still need to describe static checking|
 |Struct members with bounds.|Complete|
 |Inline bounds declarations.|Complete|
 |Parsing relative alignment clauses|Complete|
