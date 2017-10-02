@@ -79,7 +79,7 @@ For a list of work items, see the [Syntax work stream milestone](https://github.
 |Parsing relative alignment clauses|Complete|
 |Bounds-safe interface annotations.|Complete|
 |New cast operators.|Complete|
-|Checked blocks, including a top-level pragma|Almost complete|
+|Checked blocks, including a top-level pragma|Complete|
 |Bundled blocks.|Not started|
 |A `dynamic_check` operator.|Complete|
 |Checking redeclarations|Complete|
@@ -94,7 +94,7 @@ For a list of work items, see the [runtime checking work stream milestone](https
 |Insertion of null checks for pointer arithmetic|Not started|
 |Infer bounds for simple expressions|In-progress: still need to handle current_expr_value, compound literals, and a few corner cases|
 |Handle side-effects that affect bounds|Not started|
-|Insertion of bounds checks|Complete except for expressions that need bounds inference|
+|Insertion of bounds checks|Complete except for expressions that need bounds inference and pointers to null-terminated arrays|
 |Dynamic_bounds_cast operator checks|Complete|
 |Checking pointer arithmetic for overflow|Not started - not clear if it should be postponed for now}
 
