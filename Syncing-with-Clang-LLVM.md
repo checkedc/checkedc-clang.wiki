@@ -12,6 +12,12 @@ As of June 20, 2017, the SVN Revisions are:
 - llvm: `r301852`
 - clang: `r301840` (`r301847` is the closest to llvm's `r301852`, but this is broken on Windows. Next update we don't want to do this.)
 
+## Source updates in progress
+
+As of December 2, 2017, we are in the process of updating to more recent sources.  The SVN revisions are:
+- llvm: r317154 (Git revision 77c58f0a)
+- clang: r317150 (Git revision ad9b4c40)
+
 ## Discovering Revisions
 
 The short answer, to find the commit closest to (or just before) a svn commit with number `<REVID>`:
