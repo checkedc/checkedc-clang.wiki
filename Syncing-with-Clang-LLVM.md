@@ -14,7 +14,7 @@ As of June 20, 2017, the SVN Revisions are:
 
 ## Source updates in progress
 
-As of December 2, 2017, we are in the process of updating to more recent sources.  The SVN revisions are:
+As of December 2, 2017, we are in the process of updating to more recent sources.  The sources are just before the branch for Release 5.0.1 of LLVM/clang, which is currently undergoing release candidate testing.  The SVN revisions are:
 - llvm: r317154 (Git revision 77c58f0a)
 - clang: r317150 (Git revision ad9b4c40)
 
