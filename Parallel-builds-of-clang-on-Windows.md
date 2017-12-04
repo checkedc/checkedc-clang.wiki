@@ -10,18 +10,18 @@ Note that parallel builds of debug builds of LLVM bottleneck on LLVM table gener
 
 Here are recommended settings for parallel builds of clang/LLVM using msbuild.  These seem to provide a good trade-off between parallelism and memory usage.
 ```
-msbuild /p:CL_MPCount=6 /m
+msbuild /p:CL_MPCount=3 /m
 ```
 
 ## Visual Studio IDE
 
-If you are building from the Visual Studio IDE, in VS 2015 go to _Debug->Options->Projects and Solutions->VC++ Project Solutions_ and set the `Maximum Number of concurrent C++ compilations` to 6.  
+If you are building from the Visual Studio IDE, in VS 2015 or VS 2017 go to _Debug->Options->Projects and Solutions->VC++ Project Solutions_ and set the `Maximum Number of concurrent C++ compilations` to 3.  
 
 ## Understanding the settings
 
-`CL_MPCount` is a build variable that [controls](https://blogs.msdn.microsoft.com/visualstudio/2010/03/07/tuning-c-build-parallelism-in-vs2010/) the number of parallel compilations launched by the cl C++ compiler driver. We recommend setting it to 4 or 6, if you have at least 1 GByte of memory per CPU core on your machine.   If you have less than 1 GByte of memory per CPU core (or a lot more memory than that), you should it to _Total amount of memory on your machine_ / _(# cores * 256 Mbytes)_.  For msbuild, we recommend also using the `/m` switch (short for `/maxcpucount`), which will cause msbuild to try to create one build task per core.
+`CL_MPCount` is a build variable that [controls](https://blogs.msdn.microsoft.com/visualstudio/2010/03/07/tuning-c-build-parallelism-in-vs2010/) the number of parallel compilations launched by the cl C++ compiler driver. We recommend setting it to 2 or 3, if you have at least 1 GByte of memory per CPU core on your machine.   If you have less than 1 GByte of memory per CPU core (or a lot more memory than that), you should it to _Total amount of memory on your machine_ / _(# cores * 512 Mbytes)_.  For msbuild, we recommend also using the `/m` switch (short for `/maxcpucount`), which will cause msbuild to try to create one build task per core.
 
-The setting in the IDE corresponds to the `CL_CPUCount` variable in msbuild.  By default, 0 causes it to be the number of available CPU cores on your machine, which is too much.  Visual Studio already sets the `/m` flag by default. The VS 2015 setting under _Debug->Options->Projects and Solutions ->Build and Run_ for the maximum number of parallel project builds corresponds to the `/m` option to msbuild.
+The setting in the IDE corresponds to the `CL_CPUCount` variable in msbuild.  By default, 0 causes it to be the number of available CPU cores on your machine, which is too much.  Visual Studio already sets the `/m` flag by default. The VS 2017 setting under _Debug->Options->Projects and Solutions ->Build and Run_ for the maximum number of parallel project builds corresponds to the `/m` option to msbuild.
 
 # Details
 
@@ -41,8 +41,9 @@ The clang build does other things besides invoke the C++ compiler. It invokes to
 
 We need to make a trade-off: it seems better to set the build system parallelism to be high, and limit the individual compiler node parallelism to a constant.  Modern OSes are very good at time-slicing CPU time across processes.  They are not so good at time-slicing physical memory across processes.  When there is more demand for physical memory than is actually available, this leads to virtual memory thrashing.  Our goal is to create high CPU utilization while limiting memory usage to physical memory.
 
-We have found that limiting the number of parallel C compiler processes spawned by the C++ compiler driver to 4 to 6 and setting the build system parallelism to the number of cores seems to achieve this.  This is given 1 GB physical memory/core (166 MByte to 256 MBytes of memory/C++ compiler process).  For 6 processes, you can do this by adding the following options to MSBuild:
+We have found that limiting the number of parallel C compiler processes spawned by the C++ compiler driver to 2 to 3 and setting the build system parallelism to the number of cores seems to achieve this.  This is given 1 GB physical memory/core (333 MByte to 512 MBytes of memory/C++ compiler process).  For 3 processes, you can do this by adding the following options to MSBuild:
 ```
-msbuild /p:CL_MPCount=6 /m
+msbuild /p:CL_MPCount=3 /m
 ```
 If you have less memory per core, you'll need to reduce the amount of build parallelism accordingly.  We would suggest reducing the number of parallel C compiler launches.
+
