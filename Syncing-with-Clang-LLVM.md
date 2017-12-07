@@ -1,6 +1,6 @@
 We are trying to regularly update our two repos (https://github.com/Microsoft/checkedc-clang and https://github.com/microsoft/checkedc-llvm) to fold in recent changes to the main Clang/LLVM repositories.
 
-The main Clang/LLVM repositories are all hosted on llvm's SVN server. While each are separate, they have a universal SVN revision numbering (across all of LLVM's repositories), which helps us updating.
+The main Clang/LLVM repositories are all hosted on llvm's SVN server. While each are separate, they have a universal SVN revision numbering (across all of LLVM's repositories), which helps us in updating.
 
 We want to update both repositories to the same SVN rev-id. As SVN revisions are separate between the repos, one repo will be on an earlier SVN revision, but there should be no commits between the two repos' SVN revisions.
 
@@ -8,13 +8,7 @@ We point the `baseline` branch at the clean Clang/LLVM revision in each reposito
 
 ## Current Revision
 
-As of June 20, 2017, the SVN Revisions are:
-- llvm: `r301852`
-- clang: `r301840` (`r301847` is the closest to llvm's `r301852`, but this is broken on Windows. Next update we don't want to do this.)
-
-## Source updates in progress
-
-As of December 2, 2017, we are in the process of updating to more recent sources.  The sources are just before the branch for Release 5.0.1 of LLVM/clang, which is currently undergoing release candidate testing.  The SVN revisions are:
+As of December 2, 2017, the sources are just before the branch for Release 5.0.1 of LLVM/clang, which is currently undergoing release candidate testing.  The SVN revisions are from Nov. 1, 2017 and are:
 - llvm: r317154 (Git revision 77c58f0a)
 - clang: r317150 (Git revision ad9b4c40)
 
