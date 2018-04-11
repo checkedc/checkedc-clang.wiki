@@ -1,10 +1,24 @@
 This page describes how to use the Checked C version of clang. 
 
-The Checked C version of clang is *not ready for production use*.   The implementation of Checked C is fairly incomplete, the compiler has only been tested on x86 and x64 Windows and x64 Linux, and testing has not been extensive.  For example, we have not compiled and test large production C and C++ code bases using the compiler. The compiler is quite similar to version 6.0.0 of clang, except that we haven't applied fixes made during the stabilization period of 6.0.0 (after the branch for 6.0.0 was taken. 
+The Checked C version of clang is **not ready for production use**.   The implementation of the Checked C extension is fairly incomplete, the compiler has only been tested on x86 and x64 Windows and x64 Linux, and testing has not been extensive.  For example, we have not compiled and test large production C and C++ code bases using the compiler. The compiler is quite similar to version 6.0.0 of clang, except that we haven't applied fixes made during the stabilization period of 6.0.0 (after the branch for 6.0.0 was taken. 
 
 ## Basic usage
 
 The extension is enabled by default, so just use Checked C version of clang as you would use clang.  
+
+If bounds checking or other Checked C checking fails at runtime, your program will execute an illegal instruction.  YOu can C signal handling to catch the illegal instruction signal and have your program exit gracefully.  For example:
+```
+#include <signal.h>
+void handle_error(int err) {
+  _Exit(0);
+}
+
+int main(int argc, _Array_ptr<_Nt_array_ptr<char>> argv : count(argc)) {
+  // Set up the handler for a failing runtime check.   A SIGILL is raised when a Checked C
+  // runtime check fails.
+  signal(SIGILL, handle_error);
+  ...
+```
 
 ## New compiler flags
 
