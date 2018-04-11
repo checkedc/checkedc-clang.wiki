@@ -1,6 +1,10 @@
-This page describe flags and warnings that have been added to the Checked C version of the clang compiler.
+This page describes how to use the Checked C version of clang. The Checked C version of clang is _not ready for production use_.   The implementation of Checked C is fairly incomplete, the compiler has only been tested on x86 and x64 Windows and x64 Linux, and testing has not been extensive (for example, we have nt compiled and test large production C and C++ code bases using the compiler).   The compiler is quite similar to version 6.0.0 of clang, except that we haven't applied fixes made during the stabilization period of 6.0.0 (after the branch for 6.0.0 was taken. 
 
-## New flags
+## Basic usage
+
+The extension is enabled by default, so just use Checked C version of clang as you would use clang.  
+
+## New compiler flags
 
 The flag `-fcheckedc-extension` enables the Checked C language extension.  It is on by default.   If you need to disable the Checked C language extension, you can use the flag `-fno-checkedc-extension.`
 
@@ -38,3 +42,15 @@ However, you may not want to modify your code until the static checking gets sma
 - `-Wno-check-bounds-decls` turns off all warnings.
 - `-Wno-check-bounds-decls-unchecked-scope` turns off warnings for unchecked scopes.
 - `-Wno-check-bounds-decls-checked-scope` turns off warnings for checked scopes (not recommended).
+
+## Checking memory accesses
+
+The compiler uses the static analysis for checking of bounds declarations to check memory accesses also.  The compiler will warn when it encounters a memory access that is definitely out-of-bounds.  The program will crash with a bounds checking failure if it ever reaches that memory access.   You can disable this warning with
+
+- `-Wno-check-memory-accesses`
+
+## Checking uses of `dynamic_check`.
+
+Checked C introduces a `dynamic_check(e)`expression that always checks that `e` is true at runtime.  If it fails, the program exits with a runtime failure.  Unlike asserts, this operation is never removed.   The compiler will warn if it provides that `e` will always be false.  You can disable this warning with
+
+- `-Wno-checkedc`
