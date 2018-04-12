@@ -43,6 +43,10 @@ int main(int argc, _Array_ptr<_Nt_array_ptr<char>> argv : count(argc)) {
   signal(SIGILL, handle_error);
   ...
 ```
+Note: for now, the call to `signal` must be put in an unchecked block to avoid a compiler crash.  This is due to [Github issue #478](https://github.com/Microsoft/checkedc-clang/issues/478)
+```
+  unchecked { signal(SIGILL, handle_error); }
+```
 
 ## New compiler flags
 
