@@ -1,10 +1,10 @@
 This page describes how to use the Checked C version of clang. 
 
-The Checked C version of clang is **not ready for production use**.   The implementation of the Checked C extension is fairly incomplete, the compiler has only been tested on x86 and x64 Windows and x64 Linux, and testing has not been extensive.  For example, we have not compiled and tested large production C code bases using the compiler. The compiler is quite similar to version 6.0.0 of clang, except that we haven't applied fixes made during the stabilization period of 6.0.0 (after the branch for 6.0.0 was taken).
+The Checked C version of clang is **not ready for production use**.   The implementation of the Checked C extension is fairly incomplete, the compiler has only been tested on x86 and x64 Windows and x64 Linux, and the compiler has not been tested extensively. For example, we have not compiled and tested large production C code bases using the compiler. The compiler is quite similar to version 6.0.0 of clang, except that we haven't applied fixes made during the stabilization period of 6.0.0 (after the branch for 6.0.0 was taken).
 
 ## Getting started
 
-The extension is enabled by default, so just use Checked C version of clang as you would use clang.  
+The extension is enabled by default, so just use the Checked C version of clang as you would use clang.  
 
 ### Hello, world
 Here is the source code for "hello, world" in Checked C:
@@ -19,18 +19,18 @@ int main(int argc, nt_array_ptr<char> argv checked[] : count(argc)) {
   return 0;
 }
 ```
-If have a copy of the Checked C repo and clang is on your path, just go to the sample directory and run `clang hello-world.c` to compile the program.
+If you have a copy of the Checked C repo and clang is on your path, just go to the sample directory and run `clang hello-world.c` to compile the program.
 
 ### Header files
 
 There are Checked C versions of the [C standard library headers](https://github.com/Microsoft/checkedc/tree/master/include).  These redeclare existing C functions with bounds-safe interfaces that describe their expected behavior.  These are already on your clang system include path, so you don't need to do anything to add it to your include path.
 
-If you are using `#pragma BOUNDS_CHECKED on` at the top-level of a C file to force the use of only checked types, you should include these header files _before_ your top-level `#pragma BOUNDS_CHECKED ON` pragma (we haven't implemented pushing/popping BOUNDS_CHECK pragmas yet, and each header file ends with `#pragma BOUNDS_CHECK OFF`).
+If you are using `#pragma BOUNDS_CHECKED ON` at the top-level of a C file to require only checked types to be used, you should include the checked header files _before_ your top-level `#pragma BOUNDS_CHECKED ON` pragma (we haven't implemented pushing/popping BOUNDS_CHECK pragmas yet, and each header file ends with `#pragma BOUNDS_CHECK OFF`).
 
-If you want to use easy-to-read names for your Checked C types and keywords (such as `array_ptr` instead of `_Array_ptr`) use `#include <stdchecked.h>`.   This include file is also already on your clang system include path.  You can only use this header file if your code doesn't use a easy-to-read name as an identifier (`ptr` is a popular identifier name).  
+If you want to use easy-to-read names for your Checked C types and keywords (such as `array_ptr` instead of `_Array_ptr`) use `#include <stdchecked.h>`.   This include file is also already on your clang system include path.  You can only use this header file if your code doesn't use an easy-to-read name as an identifier (`ptr` is a popular identifier name).  
 
 ### Runtime checking failures
-If bounds checking or other Checked C runtime checks fail, your program will execute an illegal instruction.  You can C signal handling to catch the illegal instruction signal and have your program exit gracefully.  For example:
+If bounds checking or other Checked C runtime checks fail, your program will execute an illegal instruction.  You can use C signal handling to catch the illegal instruction signal and have your program exit gracefully.  For example:
 ```
 #include <signal.h>
 void handle_error(int err) {
@@ -62,11 +62,11 @@ void f(array_ptr<int> p : count(len), int len) {
 The declared bounds for `r` of `count(len)` are valid because `p` has inferred bounds of `count(len)`   The bounds of the left-hand side of the initializer (`count(len)`) imply that the bounds for the right-hand side are valid.
 
 The compiler does one of three things when it checks a bounds declaration:
-1. Prove to itself that the declared bounds are valid.  In this case, the compiler is silent.
-2. Prove to itself that the declared bounds are invalid.  In this case, the compiler issues an error message.  The error message cannot be suppressed.
+1. Prove that the declared bounds are valid.  In this case, the compiler is silent.
+2. Prove that the declared bounds are invalid.  In this case, the compiler issues an error message.  The error message cannot be suppressed.
 3. Be unable to prove that the declared bounds are valid or invalid. In this case, the compiler issues a warning.  The static checking is not very sophisticated at this point.  It does not understand simple dataflow facts across statements, for example, so the compiler could issue many warnings for bounds declarations, depending on your source code.
 
-Our recommended approach where the compiler issues a warning to use a `dynamic_bounds_cast` expression to check that the bounds are valid at run time. For example, given
+Our recommended approach where the compiler issues a warning is to use a `dynamic_bounds_cast` expression to check that the bounds are valid at run time. For example, given
 ```
 array_ptr<int> p : count(len) = ...
 array_ptr<int> r : count(len - 1) = p + 1;
@@ -77,7 +77,7 @@ array_ptr<int> r : count(len - 1) =
    dynamic_bounds_cast<array_ptr<int>>(p + 1, count(len - 1);
 ```
 
-However, you may not want to modify your code until the static checking gets smarter.  If you do that, we *strongly* recommend you carefully code review the warnings, to make sure that the bounds declrations are correct.   You can use the following flags to suppress warnings about checking of bounds declarations.
+However, you may not want to modify your code until the static checking gets smarter.  If you do that, we *strongly* recommend you carefully =review code the warnings to make sure that the bounds declrations are correct.   You can use the following flags to suppress warnings about checking of bounds declarations.
 
 - `-Wno-check-bounds-decls` turns off all warnings.
 - `-Wno-check-bounds-decls-unchecked-scope` turns off warnings for unchecked scopes.
