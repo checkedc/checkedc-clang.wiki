@@ -36,7 +36,7 @@ Checked blocks and the top-level pragma for checked blocks ensure that code is o
 
 |Post-Version 1 language features|
 |--------------------------------|
-|Ensuring initialization of heap-allocated data or stack-allocated arrays.|
+|Ensuring initialization of heap-allocated data.|
 |Checking initialization of local variables in a flow-sensitive fashion.|
 |Nullable pointers.|
 |Where clauses|
