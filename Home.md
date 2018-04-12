@@ -6,7 +6,7 @@ This wiki contains information specific to the Checked C clang implementation.  
 
 - For directions how to use the Checked C clang compiler, see the [Checked C clang user manual](https://github.com/Microsoft/checkedc-clang/wiki/Checked-C-clang-user-manual).
 - For directions on how to build the Checked C clang compiler, see [Setup and Build directions](https://github.com/Microsoft/checkedc-clang/blob/master/docs/checkedc/Setup-and-Build.md).
-- For direction on testing the compiler after you have built it, see [Testing](docs/checkedc/Testing.md).
+- For directions on testing the compiler after you have built it, see [Testing](docs/checkedc/Testing.md).
 - The [Implementation Notes](docs/checkedc/Implementation-Notes.md) describe the implementation of Checked C
    in LLVM\clang.
 
