@@ -1,12 +1,12 @@
 This page describes how to use the Checked C version of clang. 
 
-The Checked C version of clang is **not ready for production use**.   The implementation of the Checked C extension is fairly incomplete, the compiler has only been tested on x86 and x64 Windows and x64 Linux, and testing has not been extensive.  For example, we have not compiled and test large production C and C++ code bases using the compiler. The compiler is quite similar to version 6.0.0 of clang, except that we haven't applied fixes made during the stabilization period of 6.0.0 (after the branch for 6.0.0 was taken. 
+The Checked C version of clang is **not ready for production use**.   The implementation of the Checked C extension is fairly incomplete, the compiler has only been tested on x86 and x64 Windows and x64 Linux, and testing has not been extensive.  For example, we have not compiled and tested large production C and C++ code bases using the compiler. The compiler is quite similar to version 6.0.0 of clang, except that we haven't applied fixes made during the stabilization period of 6.0.0 (after the branch for 6.0.0 was taken. 
 
-## Basic usage
+## Getting started.
 
 The extension is enabled by default, so just use Checked C version of clang as you would use clang.  
 
-If bounds checking or other Checked C checking fails at runtime, your program will execute an illegal instruction.  YOu can C signal handling to catch the illegal instruction signal and have your program exit gracefully.  For example:
+If bounds checking or other Checked C checking fails at runtime, your program will execute an illegal instruction.  You can C signal handling to catch the illegal instruction signal and have your program exit gracefully.  For example:
 ```
 #include <signal.h>
 void handle_error(int err) {
@@ -18,6 +18,26 @@ int main(int argc, _Array_ptr<_Nt_array_ptr<char>> argv : count(argc)) {
   // runtime check fails.
   signal(SIGILL, handle_error);
   ...
+```
+If you want to use nice names for your Checked C types (such as `array_ptr` instead of `_Array_ptr`) use `#include <stdchecked.h>`.   This include file is already on your clang system include path, so you don't need to do anything to add it to your include path.   You can only use this header file if your code doesn't use a nice type name as an identifier (`ptr` is a popular identifier name).  
+
+We have created Checked C versions of the [C standard library headers](https://github.com/Microsoft/checkedc/tree/master/include).  These redeclare existing C functions with bounds-safe interfaces that describe their expected behavior.  These are already on your clang system path, so you can just include them in your program. 
+
+If you are using `#pragma BOUNDS_CHECKED on` at the top-level of your C file to force the use of only checked types, you should include these header files _before your top-level `#pragma BOUNDS_CHECKED on` pragma (we haven't implemented pushing/popping BOUNDS_CHECK pragmas yet, and each header file ends with `#pragma BOUNDS_CHECK ON').
+
+### Hello, world
+
+Here is the source code for "hello, world" in Checked C:
+```
+#include <stdio_checked.h>
+#include <stdchecked.h>
+
+#pragma BOUNDS_CHECKED ON
+
+int main(int argc, nt_array_ptr<char> argv checked[] : count(argc)) {
+  puts("hello, world");
+  return 0;
+}
 ```
 
 ## New compiler flags
