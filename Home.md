@@ -16,7 +16,7 @@ We are implementing a subset of the Checked C extension that can be used to add 
 checking to real-world C programs.   The implementation roadmap and status are 
 [here](https://github.com/Microsoft/checkedc-clang/wiki/Implementation-roadmap-and-status).
 
-## Build Status
+## Build status
 
 |Configuration|Testing|Status|
 |--------|---------------|-------|
