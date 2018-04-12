@@ -89,8 +89,8 @@ The compiler uses the static analysis for checking of bounds declarations to che
 
 - `-Wno-check-memory-accesses`
 
-## Checking uses of `dynamic_check`.
+## Checking uses of dynamic_check
 
-Checked C introduces a `dynamic_check(e)`expression that always checks that `e` is true at runtime.  If it fails, the program exits with a runtime failure.  Unlike asserts, this operation is never removed.   The compiler will warn if it provides that `e` will always be false.  You can disable this warning with
+Checked C introduces a `dynamic_check(e)`expression that always checks that `e` is true at runtime.  If it fails, the program exits with a runtime failure.  Unlike asserts, this expression is never removed.   The compiler will warn if it proves that `e` will always be false.  You can disable this warning with
 
 - `-Wno-checkedc`
