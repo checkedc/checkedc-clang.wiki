@@ -73,7 +73,7 @@ For a list of work items, see the [Syntax work stream milestone](https://github.
 |Language feature|Status|
 |-------|------|
 |New `ptr` and `array_ptr` pointer types, and new `checked` array types.|Complete|
-|Checked null-terminated pointers.|Design and implementation of runtime checking is complete.  Still need to implement static checking that widens pointers|
+|Checked null-terminated pointers.|Complete|
 |Struct members with bounds.|Complete|
 |Inline bounds declarations.|Complete|
 |Parsing relative alignment clauses|Complete|
@@ -108,10 +108,10 @@ For a list of work items, see the [runtime checking work stream milestone](https
 This work stream involves checking the correctness of bounds declarations and checking that
 static requirements on cast operations are met.
 
-This work will be done in three stages:
+This work will be done in four stages:
 - Simple static checking: this will rely in checking that normalized bounds expressions are syntactically equivalent,
 as well checking equivalence of bounds expression using facts about equality of variables and expressions.  For a list of work items, see the [simple static checking milestone](https://github.com/Microsoft/checkedc-clang/milestone/3).
-- Checking structures: this will extend simple static checking to lvalue expressions with structure types that have member bounds declaration. The lvalue expressions include variables and dereference expressions.  For a list of work items, see the [structure static checking](https://github.com/Microsoft/checkedc-clang/milestone/2).
+- Widening of bounds for null-terminated pointers.  When the last element in a null-terminated array is determined to be non-null at runtime, the bounds for the pointer to the array can be widened.  This work is to implement a dataflow analysis that statically widens bounds for pointers to null-terminated arrays based on program control and dataflow. Checking structures: this will extend simple static checking to lvalue expressions with structure types that have member bounds declaration. The lvalue expressions include variables and dereference expressions.  For a list of work items, see the [structure static checking](https://github.com/Microsoft/checkedc-clang/milestone/2).
 - Subrange: extend static checking to allow narrowing of bounds ranges by taking into account relational properties of variables and expressions.   
 
 
