@@ -2,5 +2,7 @@ Welcome to the checkedc-clang wiki! Checked C is a research project that is exte
 
 This wiki contains information specific to the Checked C clang implementation.  For more information on the Checked C extension, see the Checked C repo.
 
-For directions how to use the Checked C clang compiler, see our [Checked C clang user manual](https://github.com/Microsoft/checkedc-clang/wiki/Checked-C-clang-user-manual).  Our implementation roadmap and status are described [here](https://github.com/Microsoft/checkedc-clang/wiki/Implementation-roadmap-and-plans).
+- For directions how to use the Checked C clang compiler, see our [Checked C clang user manual](https://github.com/Microsoft/checkedc-clang/wiki/Checked-C-clang-user-manual).
+- For direction how to build the Checked C clanag compiler, see our [Setup and Build directions](https://github.com/Microsoft/checkedc-clang/blob/master/docs/checkedc/Setup-and-Build.md).
+- Our implementation roadmap and status are described [here](https://github.com/Microsoft/checkedc-clang/wiki/Implementation-roadmap-and-plans).
 
