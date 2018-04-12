@@ -111,7 +111,8 @@ static requirements on cast operations are met.
 This work will be done in four stages:
 - Simple static checking: this will rely in checking that normalized bounds expressions are syntactically equivalent,
 as well checking equivalence of bounds expression using facts about equality of variables and expressions.  For a list of work items, see the [simple static checking milestone](https://github.com/Microsoft/checkedc-clang/milestone/3).
-- Widening of bounds for null-terminated pointers.  When the last element in a null-terminated array is determined to be non-null at runtime, the bounds for the pointer to the array can be widened.  This work is to implement a dataflow analysis that statically widens bounds for pointers to null-terminated arrays based on program control and dataflow. Checking structures: this will extend simple static checking to lvalue expressions with structure types that have member bounds declaration. The lvalue expressions include variables and dereference expressions.  For a list of work items, see the [structure static checking](https://github.com/Microsoft/checkedc-clang/milestone/2).
+- Widening of bounds for null-terminated pointers.  When the last element in a null-terminated array is determined to be non-null at runtime, the bounds for the pointer to the array can be widened.  This work is to implement a dataflow analysis that statically widens bounds for pointers to null-terminated arrays based on program control and dataflow.
+- Checking structures: this will extend simple static checking to lvalue expressions with structure types that have member bounds declaration. The lvalue expressions include variables and dereference expressions.  For a list of work items, see the [structure static checking](https://github.com/Microsoft/checkedc-clang/milestone/2).
 - Subrange: extend static checking to allow narrowing of bounds ranges by taking into account relational properties of variables and expressions.   
 
 
