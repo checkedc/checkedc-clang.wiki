@@ -1,6 +1,6 @@
 This page describes how to use the Checked C version of clang. 
 
-The Checked C version of clang is **not ready for production use**.   The implementation of the Checked C extension is fairly incomplete, the compiler has only been tested on x86 and x64 Windows and x64 Linux, and testing has not been extensive.  For example, we have not compiled and tested large production C and C++ code bases using the compiler. The compiler is quite similar to version 6.0.0 of clang, except that we haven't applied fixes made during the stabilization period of 6.0.0 (after the branch for 6.0.0 was taken. 
+The Checked C version of clang is **not ready for production use**.   The implementation of the Checked C extension is fairly incomplete, the compiler has only been tested on x86 and x64 Windows and x64 Linux, and testing has not been extensive.  For example, we have not compiled and tested large production C and C++ code bases using the compiler. The compiler is quite similar to version 6.0.0 of clang, except that we haven't applied fixes made during the stabilization period of 6.0.0 (after the branch for 6.0.0 was taken).
 
 ## Getting started
 
@@ -23,11 +23,11 @@ If have a copy of the Checked C repo and clang is on your path, just go to the s
 
 ### Header files
 
-There are Checked C versions of the [C standard library headers](https://github.com/Microsoft/checkedc/tree/master/include).  These redeclare existing C functions with bounds-safe interfaces that describe their expected behavior.  These are already on your clang system include path, so you can just include them in your program. 
+There are Checked C versions of the [C standard library headers](https://github.com/Microsoft/checkedc/tree/master/include).  These redeclare existing C functions with bounds-safe interfaces that describe their expected behavior.  These are already on your clang system include path, so you don't need to do anything to add it to your include path.
 
-If you are using `#pragma BOUNDS_CHECKED on` at the top-level of a C file to force the use of only checked types, you should include these header files _before_ your top-level `#pragma BOUNDS_CHECKED ON` pragma (we haven't implemented pushing/popping BOUNDS_CHECK pragmas yet, and each header file ends with `#pragma BOUNDS_CHECK OFF').
+If you are using `#pragma BOUNDS_CHECKED on` at the top-level of a C file to force the use of only checked types, you should include these header files _before_ your top-level `#pragma BOUNDS_CHECKED ON` pragma (we haven't implemented pushing/popping BOUNDS_CHECK pragmas yet, and each header file ends with `#pragma BOUNDS_CHECK OFF`).
 
-If you want to use easy-to-read names for your Checked C types and keywords (such as `array_ptr` instead of `_Array_ptr`) use `#include <stdchecked.h>`.   This include file is already on your clang system include path, so you don't need to do anything to add it to your include path.   You can only use this header file if your code doesn't use a easy-to-read name as an identifier (`ptr` is a popular identifier name).  
+If you want to use easy-to-read names for your Checked C types and keywords (such as `array_ptr` instead of `_Array_ptr`) use `#include <stdchecked.h>`.   This include file is also already on your clang system include path.  You can only use this header file if your code doesn't use a easy-to-read name as an identifier (`ptr` is a popular identifier name).  
 
 ### Runtime checking failures
 If bounds checking or other Checked C runtime checks fail, your program will execute an illegal instruction.  You can C signal handling to catch the illegal instruction signal and have your program exit gracefully.  For example:
@@ -48,7 +48,7 @@ int main(int argc, _Array_ptr<_Nt_array_ptr<char>> argv : count(argc)) {
 
 The flag `-fcheckedc-extension` enables the Checked C language extension.  It is on by default.   If you need to disable the Checked C language extension, you can use the flag `-fno-checkedc-extension.`
 
-The flag `fdump-inferred-bounds` is meant for compiler developer use.  It causes the compiler to dump the bounds that the compiler is inferring for program expressions.  The dumped bounds are expressed using the internal clang IR.  This is useful for seeing exactly what bounds the compiler _really_ thinks an expression has, which makes it helpful for debugging problems related to bounds inference or incorrect bounds.
+The flag `-fdump-inferred-bounds` is meant for compiler developer use.  It causes the compiler to dump the bounds that the compiler is inferring for program expressions.  The dumped bounds are expressed using the internal clang IR.  This is useful for seeing exactly what bounds the compiler _really_ thinks an expression has, which makes it helpful for debugging problems related to bounds inference or incorrect bounds.
 
 ## Warnings for checking of bounds declarations
 
