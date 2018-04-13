@@ -1,6 +1,6 @@
 The Checked C clang compiler is still incomplete, with core features under active development.  In a few situations, the compiler does not yet insert runtime checks required by the specification.  Some important parts of the static checking of bounds declarations are not implemented yet.
 
-# Runtime checks
+## Runtime checks
 
 Most runtime checks required by the Checked C specification are inserted by the compiler.   Here are the checks that are not inserted:
 - The compiler does not insert a bounds check if the return value of a function is immediately dereferenced or if the value of an array literal is immediately dereferenced. 
@@ -15,7 +15,7 @@ array_ptr<int> forged_pointer : count(5) = x + 5;   // null check on x missing
 ```
 - Overflow checking on checked pointer arithmetic
 
-# Static checking of bounds declarations
+## Static checking of bounds declarations
 
 The static checking of bounds declarations ensures that bounds that are declared are correct.  With the static checking not being fully implemented yet, it is possible for programmers to declare bounds that are wrong or to corrupt bounds information.  This could result in missing runtime bounds checks, if the bounds are wider than they should be.  The following static checking is not implemented yet:
 
