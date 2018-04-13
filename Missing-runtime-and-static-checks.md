@@ -2,7 +2,7 @@ The Checked C clang compiler is still incomplete, with core features under activ
 
 # Runtime checks
 
-Most runtime checks required by the Checked C specification inserted by the compiler.   Here are the checks that are not inserted:
+Most runtime checks required by the Checked C specification are inserted by the compiler.   Here are the checks that are not inserted:
 - The compiler does not insert a bounds check if the return value of a function is immediately dereferenced or if the value of an array literal is immediately dereferenced. 
 ```
 array_ptr<int> f(void) : count(10);
