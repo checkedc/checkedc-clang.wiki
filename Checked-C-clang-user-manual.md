@@ -32,7 +32,9 @@ If you want to use easy-to-read names for your Checked C types and keywords (suc
 ### Runtime checking failures
 If bounds checking or other Checked C runtime checks fail, your program will execute an illegal instruction.  You can use C signal handling to catch the illegal instruction signal and have your program exit gracefully.  For example:
 ```
-#include <signal.h>
+#include <stdlib_checked.h>
+#include <signal_checked.h>
+
 void handle_error(int err) {
   _Exit(1);
 }
@@ -56,7 +58,7 @@ The flag `-fdump-inferred-bounds` is meant for compiler developer use.  It cause
 
 ## Warnings for checking of bounds declarations
 
-The compiler always checks whether declared bounds are valid.   This is important because bounds checking is not meaningful if the declared bounds are wrong.    Declared bounds are valid if they follow from existing declared bounds and other information in the program.   For example, given
+The compiler always checks whether declared bounds are valid.   This is important because bounds checking is not meaningful if the declared bounds are wrong.    Declared bounds are valid if they are implied by existing declared bounds and other information in the program.   For example, given
 ```
 void f(array_ptr<int> p : count(len), int len) {
   array_ptr<int> r : count(len) = p;
@@ -78,10 +80,10 @@ array_ptr<int> r : count(len - 1) = p + 1;
 the compiler will issue a warning for the assignment to `r`.  This can be avoided with:
 ```
 array_ptr<int> r : count(len - 1) = 
-   dynamic_bounds_cast<array_ptr<int>>(p + 1, count(len - 1);
+   dynamic_bounds_cast<array_ptr<int>>(p + 1, count(len - 1));
 ```
 
-However, you may not want to modify your code until the static checking gets smarter.  If you do that, we *strongly* recommend you carefully =review code the warnings to make sure that the bounds declrations are correct.   You can use the following flags to suppress warnings about checking of bounds declarations.
+However, you may not want to modify your code until the static checking gets smarter.  If you do that, we *strongly* recommend you carefully review code the warnings to make sure that the bounds declarations are correct.   You can use the following flags to suppress warnings about checking of bounds declarations.
 
 - `-Wno-check-bounds-decls` turns off all warnings.
 - `-Wno-check-bounds-decls-unchecked-scope` turns off warnings for unchecked scopes.
