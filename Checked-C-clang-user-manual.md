@@ -6,7 +6,11 @@ The compiler is quite similar to version 6.0.0 of clang, except that we haven't 
 
 ## Getting started
 
-The extension is enabled by default, so just use the Checked C version of clang as you would use clang.  
+The extension is enabled by default, so just use the Checked C version of clang like you would use clang.  If you had a source file myfile.c, you can compile it using:
+```
+clang myfile.c
+```
+This assumes that the Checked C version of clang is on your path.
 
 ### Hello, world
 Here is the source code for "hello, world" in Checked C:
