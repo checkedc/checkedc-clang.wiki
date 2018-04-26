@@ -18,7 +18,10 @@ Here is the source code for "hello, world" in Checked C:
 #include <stdio_checked.h>
 #include <stdchecked.h>
 
-#pragma BOUNDS_CHECKED ON
+// Checked scopes allow use of only checked pointer or array types.
+// Existing declarations with unchecked pointer or array types can
+// be used if they have bounds-safe interfaces.
+#pragma CHECKED_SCOPE ON
 
 int main(int argc, nt_array_ptr<char> argv checked[] : count(argc)) {
   puts("hello, world");
@@ -51,11 +54,6 @@ int main(int argc, _Array_ptr<_Nt_array_ptr<char>> argv : count(argc)) {
   signal(SIGILL, handle_error);
   ...
 ```
-Note: for now, the call to `signal` must be put in an unchecked block to avoid a compiler crash.  This is due to [Github issue #478](https://github.com/Microsoft/checkedc-clang/issues/478)
-```
-  unchecked { signal(SIGILL, handle_error); }
-```
-
 ## New compiler flags
 
 The flag `-fcheckedc-extension` enables the Checked C language extension.  It is on by default.   If you need to disable the Checked C language extension, you can use the flag `-fno-checkedc-extension.`
