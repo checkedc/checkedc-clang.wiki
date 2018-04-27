@@ -18,8 +18,8 @@ Here is the source code for "hello, world" in Checked C:
 #include <stdio_checked.h>
 #include <stdchecked.h>
 
-// Make the top-level scope a checked scope.  Only checked pointer
-// and array types can be used.
+// Make the top-level scope a checked scope.  This allows only the use of checked
+// pointer and array types.  Existing declarations must have bounds-safe interfaces.
 #pragma CHECKED_SCOPE ON
 
 int main(int argc, nt_array_ptr<char> argv checked[] : count(argc)) {
@@ -33,7 +33,7 @@ If you have a copy of the Checked C repo and clang is on your path, just go to t
 
 There are Checked C versions of the [C standard library headers](https://github.com/Microsoft/checkedc/tree/master/include).  These redeclare existing C functions with bounds-safe interfaces that describe their expected behavior.  These are already on your clang system include path, so you don't need to do anything to add it to your include path.
 
-If you are using `#pragma BOUNDS_CHECKED ON` at the top-level of a C file to require only checked types to be used, you should include the checked header files _before_ your top-level `#pragma BOUNDS_CHECKED ON` pragma (we haven't implemented pushing/popping BOUNDS_CHECK pragmas yet, and each header file ends with `#pragma BOUNDS_CHECK OFF`).
+If you are using `#pragma CHECKED_SCOPE ON` at the top-level of a C file to require only checked types to be used, you should include the checked header files _before_ your top-level `#pragma CHECKED_SCOPE ON` pragma (we haven't implemented pushing/popping CHECKED_SCOPE pragmas yet, and each header file ends with `#pragma CHECKED_SCOPE OFF`).
 
 If you want to use easy-to-read names for your Checked C types and keywords (such as `array_ptr` instead of `_Array_ptr`) use `#include <stdchecked.h>`.   This include file is also already on your clang system include path.  You can only use this header file if your code doesn't use an easy-to-read name as an identifier (`ptr` is a popular identifier name).  
 
