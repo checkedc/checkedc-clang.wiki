@@ -19,7 +19,7 @@ Here is the source code for "hello, world" in Checked C:
 #include <stdchecked.h>
 
 // Make the top-level scope a checked scope.  This allows only the use of checked
-// pointer and array types.
+// pointer and array types or declarations with bounds-safe interfaces.
 #pragma CHECKED_SCOPE ON
 
 int main(int argc, nt_array_ptr<char> argv checked[] : count(argc)) {
