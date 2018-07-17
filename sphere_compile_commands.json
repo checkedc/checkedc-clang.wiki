@@ -1,0 +1,572 @@
+[
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -o CMakeFiles/parson.dir/deps/parson/parson.c.o   -c /home/anna/repos/azure-iot-sdk-c/deps/parson/parson.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/deps/parson/parson.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/base32.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/base32.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/base32.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/base64.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/base64.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/base64.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/buffer.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/buffer.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/buffer.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/connection_string_parser.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/connection_string_parser.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/connection_string_parser.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/constbuffer.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/constbuffer.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/constbuffer.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/consolelogger.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/consolelogger.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/consolelogger.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/crt_abstractions.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/crt_abstractions.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/crt_abstractions.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/constmap.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/constmap.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/constmap.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/doublylinkedlist.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/doublylinkedlist.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/doublylinkedlist.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/gballoc.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/gballoc.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/gballoc.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/gbnetwork.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/gbnetwork.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/gbnetwork.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/gb_stdio.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/gb_stdio.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/gb_stdio.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/gb_time.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/gb_time.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/gb_time.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/gb_rand.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/gb_rand.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/gb_rand.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/hmac.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/hmac.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/hmac.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/hmacsha256.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/hmacsha256.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/hmacsha256.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/http_proxy_io.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/http_proxy_io.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/http_proxy_io.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/xio.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/xio.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/xio.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/singlylinkedlist.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/singlylinkedlist.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/singlylinkedlist.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/map.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/map.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/map.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/sastoken.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/sastoken.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/sastoken.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/sha1.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/sha1.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/sha1.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/sha224.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/sha224.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/sha224.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/sha384-512.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/sha384-512.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/sha384-512.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/strings.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/strings.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/strings.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/string_tokenizer.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/string_tokenizer.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/string_tokenizer.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/uuid.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/uuid.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/uuid.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/urlencode.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/urlencode.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/urlencode.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/usha.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/usha.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/usha.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/vector.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/vector.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/vector.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/xlogging.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/xlogging.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/xlogging.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/optionhandler.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/optionhandler.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/optionhandler.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/adapters/agenttime.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/adapters/agenttime.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/adapters/agenttime.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/adapters/condition_pthreads.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/adapters/condition_pthreads.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/adapters/condition_pthreads.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/adapters/lock_pthreads.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/adapters/lock_pthreads.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/adapters/lock_pthreads.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/adapters/platform_linux.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/adapters/platform_linux.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/adapters/platform_linux.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/adapters/socketio_berkeley.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/adapters/socketio_berkeley.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/adapters/socketio_berkeley.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/adapters/tickcounter_linux.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/adapters/tickcounter_linux.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/adapters/tickcounter_linux.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/adapters/threadapi_pthreads.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/adapters/threadapi_pthreads.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/adapters/threadapi_pthreads.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/adapters/uniqueid_linux.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/adapters/uniqueid_linux.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/adapters/uniqueid_linux.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/adapters/envvariable.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/adapters/envvariable.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/adapters/envvariable.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/adapters/linux_time.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/adapters/linux_time.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/adapters/linux_time.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/adapters/tlsio_wolfssl.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/adapters/tlsio_wolfssl.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/adapters/tlsio_wolfssl.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/wsio.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/wsio.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/wsio.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/uws_client.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/uws_client.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/uws_client.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/uws_frame_encoder.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/uws_frame_encoder.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/uws_frame_encoder.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/c-utility",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -Wall -Wextra -Wformat=2 -Wformat-security -Wno-error -DUSE_WOLFSSL -Wno-unused-variable -Wno-missing-braces -Wno-missing-field-initializers -Wno-format-nonliteral -fPIC   -std=gnu99 -o CMakeFiles/aziotsharedutil.dir/src/utf8_checker.c.o   -c /home/anna/repos/azure-iot-sdk-c/c-utility/src/utf8_checker.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/c-utility/src/utf8_checker.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/umqtt",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/umqtt/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/umqtt/deps/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -fPIC   -std=gnu99 -o CMakeFiles/umqtt.dir/src/mqtt_client.c.o   -c /home/anna/repos/azure-iot-sdk-c/umqtt/src/mqtt_client.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/umqtt/src/mqtt_client.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/umqtt",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/umqtt/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/umqtt/deps/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -fPIC   -std=gnu99 -o CMakeFiles/umqtt.dir/src/mqtt_codec.c.o   -c /home/anna/repos/azure-iot-sdk-c/umqtt/src/mqtt_codec.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/umqtt/src/mqtt_codec.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/umqtt",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/umqtt/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/umqtt/deps/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -Werror -Werror -fPIC   -std=gnu99 -o CMakeFiles/umqtt.dir/src/mqtt_message.c.o   -c /home/anna/repos/azure-iot-sdk-c/umqtt/src/mqtt_message.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/umqtt/src/mqtt_message.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/prov_auth_client.dir/src/prov_auth_client.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_auth_client.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_auth_client.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/prov_auth_client.dir/src/prov_security_factory.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_security_factory.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_security_factory.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/prov_auth_client.dir/src/iothub_auth_client.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/src/iothub_auth_client.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/src/iothub_auth_client.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/prov_auth_client.dir/src/iothub_security_factory.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/src/iothub_security_factory.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/src/iothub_security_factory.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/prov_mqtt_ws_transport.dir/src/prov_transport_mqtt_ws_client.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_transport_mqtt_ws_client.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_transport_mqtt_ws_client.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/prov_mqtt_ws_transport.dir/src/prov_transport_mqtt_common.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_transport_mqtt_common.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_transport_mqtt_common.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/prov_mqtt_transport.dir/src/prov_transport_mqtt_client.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_transport_mqtt_client.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_transport_mqtt_client.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/prov_mqtt_transport.dir/src/prov_transport_mqtt_common.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_transport_mqtt_common.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_transport_mqtt_common.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/hsm_security_client.dir/adapters/hsm_client_data.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters/hsm_client_data.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters/hsm_client_data.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/hsm_security_client.dir/adapters/hsm_client_riot.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters/hsm_client_riot.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters/hsm_client_riot.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/hsm_security_client.dir/adapters/hsm_client_tpm.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters/hsm_client_tpm.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters/hsm_client_tpm.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/prov_device_ll_client.dir/src/prov_device_ll_client.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_device_ll_client.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_device_ll_client.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/./deps/RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/adapters -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -DHSM_TYPE_X509 -DHSM_TYPE_SAS_TOKEN   -std=gnu99 -o CMakeFiles/prov_device_client.dir/src/prov_device_client.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_device_client.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/src/prov_device_client.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/msr_riot.dir/RIoT/Emulator/DICE/DiceSha256.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/DICE/DiceSha256.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/DICE/DiceSha256.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/msr_riot.dir/RIoT/Emulator/RIoT/RIoTCrypt/RiotAes128.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotAes128.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotAes128.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/msr_riot.dir/RIoT/Emulator/RIoT/RIoTCrypt/RiotAesTables.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotAesTables.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotAesTables.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/msr_riot.dir/RIoT/Emulator/RIoT/RIoTCrypt/RiotCrypt.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotCrypt.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotCrypt.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/msr_riot.dir/RIoT/Emulator/RIoT/RIoTCrypt/RiotDerEnc.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotDerEnc.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotDerEnc.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/msr_riot.dir/RIoT/Emulator/RIoT/RIoTCrypt/RiotEcc.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotEcc.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotEcc.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/msr_riot.dir/RIoT/Emulator/RIoT/RIoTCrypt/RiotHmac.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotHmac.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotHmac.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/msr_riot.dir/RIoT/Emulator/RIoT/RIoTCrypt/RiotKdf.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotKdf.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotKdf.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/msr_riot.dir/RIoT/Emulator/RIoT/RIoTCrypt/RiotSha256.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotSha256.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotSha256.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/msr_riot.dir/RIoT/Emulator/RIoT/RIoTCrypt/RiotX509Bldr.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotX509Bldr.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotX509Bldr.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/msr_riot.dir/RIoT/Emulator/RIoT/RIoTCrypt/RiotBase64.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotBase64.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/RIoT/Emulator/RIoT/RIoTCrypt/RiotBase64.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps/utpm",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/./inc  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -Werror -Werror -fPIC   -std=gnu99 -o CMakeFiles/utpm.dir/src/Marshal.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/src/Marshal.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/src/Marshal.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps/utpm",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/./inc  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -Werror -Werror -fPIC   -std=gnu99 -o CMakeFiles/utpm.dir/src/Memory.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/src/Memory.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/src/Memory.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps/utpm",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/./inc  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -Werror -Werror -fPIC   -std=gnu99 -o CMakeFiles/utpm.dir/src/tpm_codec.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/src/tpm_codec.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/src/tpm_codec.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps/utpm",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/./inc  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -Werror -Werror -fPIC   -std=gnu99 -o CMakeFiles/utpm.dir/src/gbfiledescript.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/src/gbfiledescript.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/src/gbfiledescript.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps/utpm",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/./inc  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -Werror -Werror -fPIC   -std=gnu99 -o CMakeFiles/utpm.dir/src/tpm_comm_linux.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/src/tpm_comm_linux.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/src/tpm_comm_linux.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/provisioning_client/deps/utpm",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/DICE -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/./RIoT/Emulator/RIoT/RIoTCrypt/include -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/./inc  -fPIC -D_POSIX_C_SOURCE=200112L -fPIC -fPIC  -Werror -DUSE_PROV_MODULE -DUSE_PROV_MODULE -Werror -Werror -fPIC   -std=gnu99 -o CMakeFiles/utpm.dir/src/tpm_socket_comm.c.o   -c /home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/src/tpm_socket_comm.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/src/tpm_socket_comm.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client_mqtt_ws_transport.dir/src/iothub_client_authorization.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_authorization.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_authorization.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client_mqtt_ws_transport.dir/src/iothub_client_retry_control.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_retry_control.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_retry_control.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client_mqtt_ws_transport.dir/src/iothubtransport_mqtt_common.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothubtransport_mqtt_common.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothubtransport_mqtt_common.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client_mqtt_ws_transport.dir/src/iothubtransportmqtt_websockets.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothubtransportmqtt_websockets.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothubtransportmqtt_websockets.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client_mqtt_transport.dir/src/iothub_client_authorization.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_authorization.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_authorization.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client_mqtt_transport.dir/src/iothub_client_retry_control.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_retry_control.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_retry_control.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client_mqtt_transport.dir/src/iothubtransport_mqtt_common.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothubtransport_mqtt_common.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothubtransport_mqtt_common.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client_mqtt_transport.dir/src/iothubtransportmqtt.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothubtransportmqtt.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothubtransportmqtt.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client.dir/src/iothub.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client.dir/src/iothub_client.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client.dir/src/iothub_client_core.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_core.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_core.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client.dir/src/iothub_client_core_ll.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_core_ll.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_core_ll.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client.dir/src/iothub_client_diagnostic.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_diagnostic.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_diagnostic.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client.dir/src/iothub_client_ll.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_ll.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_client_ll.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client.dir/src/iothub_device_client.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_device_client.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_device_client.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client.dir/src/iothub_device_client_ll.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_device_client_ll.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_device_client_ll.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client.dir/src/iothub_message.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_message.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothub_message.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client.dir/src/iothubtransport.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothubtransport.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/iothubtransport.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/iothub_client",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc -I/home/anna/repos/azure-iot-sdk-c/iothub_client/inc/internal -I/home/anna/repos/azure-iot-sdk-c/umqtt/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/iothub_client.dir/src/version.c.o   -c /home/anna/repos/azure-iot-sdk-c/iothub_client/src/version.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/iothub_client/src/version.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/agenttypesystem.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/agenttypesystem.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/agenttypesystem.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/codefirst.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/codefirst.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/codefirst.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/commanddecoder.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/commanddecoder.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/commanddecoder.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/datamarshaller.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/datamarshaller.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/datamarshaller.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/datapublisher.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/datapublisher.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/datapublisher.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/dataserializer.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/dataserializer.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/dataserializer.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/iotdevice.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/iotdevice.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/iotdevice.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/jsondecoder.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/jsondecoder.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/jsondecoder.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/jsonencoder.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/jsonencoder.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/jsonencoder.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/multitree.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/multitree.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/multitree.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/schema.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/schema.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/schema.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/schemalib.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/schemalib.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/schemalib.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/schemaserializer.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/schemaserializer.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/schemaserializer.c"
+},
+{
+  "directory": "/home/anna/repos/azure-iot-sdk-c/cmake/serializer",
+  "command": "/usr/local/bin/clang -DARCHITECTURE_x86_64=1 -DDONT_USE_UPLOADTOBLOB -DNO_LOGGING -I/home/anna/repos/azure-iot-sdk-c/c-utility/inc -I/home/anna/repos/azure-iot-sdk-c/c-utility/pal/linux -I/home/anna/repos/azure-iot-sdk-c/serializer/../deps/parson -I/home/anna/repos/azure-iot-sdk-c/serializer/inc -I/home/anna/repos/azure-iot-sdk-c/provisioning_client/deps/utpm/deps/c-utility/inc  -fPIC -fPIC  -Werror -DUSE_PROV_MODULE   -std=gnu99 -o CMakeFiles/serializer.dir/src/methodreturn.c.o   -c /home/anna/repos/azure-iot-sdk-c/serializer/src/methodreturn.c",
+  "file": "/home/anna/repos/azure-iot-sdk-c/serializer/src/methodreturn.c"
+}
+]

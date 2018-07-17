@@ -1,0 +1,856 @@
+     100 files     200 files     300 files     400 files     500 files     600 files     700 files     800 files     900 files    1000 files    1100 files    1200 files    1300 files    1400 files    1500 files    1600 files    1700 files    1800 files    1900 files    2000 files    2100 files    2200 files    2300 files    2400 files    2500 files    2600 files    2700 files    2800 files    2900 files    3000 files    3100 files    3200 files    3300 files    3400 files    3500 files    3600 files    3700 files    3800 files    3900 files    4000 files    4100 files    4200 files    4300 files    4400 files    4500 files    4600 files    4700 files    4800 files    4900 files    5000 files    5100 files    6223 text files.
+classified 6222 filesDuplicate file check 6222 files (1835 known unique)Unique:      100 files                                          Unique:      200 files                                          Unique:      300 files                                          Unique:      400 files                                          Unique:      500 files                                          Unique:      600 files                                          Unique:      700 files                                          Unique:      800 files                                          Unique:      900 files                                          Unique:     1000 files                                          Unique:     1100 files                                          Unique:     1200 files                                          Unique:     1300 files                                          Unique:     1400 files                                          Unique:     1500 files                                          Unique:     1600 files                                          Unique:     1700 files                                          Unique:     1800 files                                              2396 unique files.                              
+Counting:  100Counting:  200Counting:  300Counting:  400Counting:  500Counting:  600Counting:  700Counting:  800Counting:  900Counting:  1000Counting:  1100Counting:  1200Counting:  1300Counting:  1400Counting:  1500Counting:  1600Counting:  1700Counting:  1800Counting:  1900Counting:  2000Counting:  2100Counting:  2200Counting:  2300    4177 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=9.37 s (227.4 files/s, 74731.9 lines/s)
+---------------------------------------------------------------------------------------
+Language                             files          blank        comment           code
+---------------------------------------------------------------------------------------
+C                                      782          73448          64916         338549
+C/C++ Header                           428          12973           6872          57304
+C++                                     55          10239           8954          37264
+Markdown                               226          14869              0          27457
+CMake                                  379           3303           1350          11302
+C#                                      60           1792           1973           8594
+HTML                                    24              0            789           3113
+DOS Batch                               53            832            503           2296
+Bourne Shell                            76            607            530           2214
+Smalltalk                                1            761             76           2120
+Windows Module Definition                8              4              0           1035
+MSBuild script                          10              0             49            988
+CSS                                      1             10             31            533
+Java                                     3            167            301            483
+XML                                      2              1              0            308
+PowerShell                               2             57             22            203
+make                                    10             77            119            155
+XSD                                      1              0              0            119
+DTD                                      1             54            198             99
+YAML                                     1              6              0             91
+Maven                                    1              5              0             68
+JSON                                     3              2              0             36
+JavaScript                               1              1              0             29
+Dockerfile                               1              7             11             13
+sed                                      1              2              4              7
+Elixir                                   1              0              1              4
+---------------------------------------------------------------------------------------
+SUM:                                  2131         119217          86699         494384
+---------------------------------------------------------------------------------------
+azure-c-shared-utility
+     100 files     200 files     847 text files.
+classified 847 filesDuplicate file check 847 files (666 known unique)Unique:      100 files                                          Unique:      200 files                                          Unique:      300 files                                          Unique:      400 files                                          Unique:      500 files                                          Unique:      600 files                                               777 unique files.                              
+Counting:  100Counting:  200Counting:  300Counting:  400Counting:  500Counting:  600Counting:  700     132 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=1.45 s (506.2 files/s, 144206.8 lines/s)
+---------------------------------------------------------------------------------------
+Language                             files          blank        comment           code
+---------------------------------------------------------------------------------------
+C                                      299          19695          20208          82983
+C/C++ Header                           163           8537           2170          42724
+Markdown                                74           5132              0           9515
+C++                                     24           1647            984           5427
+CMake                                  106            870            422           2922
+C#                                      14            471            293           1941
+DOS Batch                               24            322            193            853
+Bourne Shell                            21            134            123            422
+Windows Module Definition                1              0              0            298
+MSBuild script                           3              0             21            177
+JSON                                     2              2              0             24
+make                                     1              7             11              8
+---------------------------------------------------------------------------------------
+SUM:                                   732          36817          24425         147294
+---------------------------------------------------------------------------------------
+testtools/ctest
+      33 text files.
+classified 33 files      33 unique files.                              
+       5 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.08 s (364.1 files/s, 184394.8 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     5            359             15          12202
+C                               12            329             58           1164
+CMake                            4             43             17            132
+DOS Batch                        3             48             31            119
+Markdown                         1             25              0             58
+Bourne Shell                     3             12             11             53
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                            29            820            134          13734
+-------------------------------------------------------------------------------
+testtools/testrunner
+      16 text files.
+classified 16 files      16 unique files.                              
+       1 file ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.07 s (218.8 files/s, 196759.1 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     3           3093             32           9784
+DOS Batch                        4             64             38            181
+CMake                            2             27              9             72
+C                                1             14              3             54
+Bourne Shell                     4             14             12             53
+Markdown                         1              9              0             32
+-------------------------------------------------------------------------------
+SUM:                            15           3221             94          10176
+-------------------------------------------------------------------------------
+testtools/umock-c
+     205 text files.
+classified 205 filesDuplicate file check 205 files (181 known unique)Unique:      100 files                                               197 unique files.                              
+Counting:  100      17 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.37 s (510.1 files/s, 160169.1 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                    29           3677            215          23738
+C                               86           4687           4965          15027
+Markdown                        19           1993              0           3377
+CMake                           36            267            103            767
+DOS Batch                       10            154             88            398
+Bourne Shell                     9             34             28            125
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                           190          10816           5401          43438
+-------------------------------------------------------------------------------
+deps/azure-ctest
+      33 text files.
+classified 33 files      33 unique files.                              
+       5 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.09 s (324.4 files/s, 164313.6 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     5            359             15          12202
+C                               12            329             58           1164
+CMake                            4             43             17            132
+DOS Batch                        3             48             31            119
+Markdown                         1             25              0             58
+Bourne Shell                     3             12             11             53
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                            29            820            134          13734
+-------------------------------------------------------------------------------
+deps/testrunner
+      16 text files.
+classified 16 files      16 unique files.                              
+       1 file ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.07 s (218.0 files/s, 196078.6 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     3           3093             32           9784
+DOS Batch                        4             64             38            181
+CMake                            2             27              9             72
+C                                1             14              3             54
+Bourne Shell                     4             14             12             53
+Markdown                         1              9              0             32
+-------------------------------------------------------------------------------
+SUM:                            15           3221             94          10176
+-------------------------------------------------------------------------------
+deps/parson
+      15 text files.
+classified 15 files      15 unique files.                              
+       9 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.02 s (292.9 files/s, 151937.8 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C                                2            252            135           2314
+Markdown                         1             17              0            128
+C/C++ Header                     1             40             73            121
+make                             1              6              0             14
+JSON                             1              0              0             12
+-------------------------------------------------------------------------------
+SUM:                             6            315            208           2589
+-------------------------------------------------------------------------------
+deps/uhttp
+     100 files     200 files     300 files     400 files     500 files     600 files     700 files     800 files     874 text files.
+classified 874 filesDuplicate file check 874 files (686 known unique)Unique:      100 files                                          Unique:      200 files                                          Unique:      300 files                                          Unique:      400 files                                          Unique:      500 files                                          Unique:      600 files                                               803 unique files.                              
+Counting:  100Counting:  200Counting:  300Counting:  400Counting:  500Counting:  600Counting:  700Counting:  800     126 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=2.03 s (371.3 files/s, 104935.7 lines/s)
+---------------------------------------------------------------------------------------
+Language                             files          blank        comment           code
+---------------------------------------------------------------------------------------
+C                                      303          20197          20600          86103
+C/C++ Header                           164           8552           2175          42782
+Markdown                                76           5233              0           9676
+C++                                     24           1647            984           5427
+CMake                                  114            933            446           3100
+C#                                      14            471            293           1941
+DOS Batch                               25            337            199            884
+Bourne Shell                            28            166            144            541
+Windows Module Definition                1              0              0            297
+MSBuild script                           3              0             21            177
+JSON                                     2              2              0             24
+make                                     1              7             11              8
+---------------------------------------------------------------------------------------
+SUM:                                   755          37545          24873         150960
+---------------------------------------------------------------------------------------
+deps/c-utility
+     100 files     200 files     847 text files.
+classified 847 filesDuplicate file check 847 files (666 known unique)Unique:      100 files                                          Unique:      200 files                                          Unique:      300 files                                          Unique:      400 files                                          Unique:      500 files                                          Unique:      600 files                                               777 unique files.                              
+Counting:  100Counting:  200Counting:  300Counting:  400Counting:  500Counting:  600Counting:  700     132 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=1.44 s (509.6 files/s, 145150.1 lines/s)
+---------------------------------------------------------------------------------------
+Language                             files          blank        comment           code
+---------------------------------------------------------------------------------------
+C                                      299          19694          20205          82950
+C/C++ Header                           163           8536           2170          42720
+Markdown                                74           5132              0           9515
+C++                                     24           1647            984           5427
+CMake                                  106            870            422           2921
+C#                                      14            471            293           1941
+DOS Batch                               24            322            193            853
+Bourne Shell                            21            134            123            422
+Windows Module Definition                1              0              0            297
+MSBuild script                           3              0             21            177
+JSON                                     2              2              0             24
+make                                     1              7             11              8
+---------------------------------------------------------------------------------------
+SUM:                                   732          36815          24422         147255
+---------------------------------------------------------------------------------------
+testtools/ctest
+      33 text files.
+classified 33 files      33 unique files.                              
+       5 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.08 s (371.7 files/s, 188237.3 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     5            359             15          12202
+C                               12            329             58           1164
+CMake                            4             43             17            132
+DOS Batch                        3             48             31            119
+Markdown                         1             25              0             58
+Bourne Shell                     3             12             11             53
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                            29            820            134          13734
+-------------------------------------------------------------------------------
+testtools/testrunner
+      16 text files.
+classified 16 files      16 unique files.                              
+       1 file ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.08 s (199.5 files/s, 179470.8 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     3           3093             32           9784
+DOS Batch                        4             64             38            181
+CMake                            2             27              9             72
+C                                1             14              3             54
+Bourne Shell                     4             14             12             53
+Markdown                         1              9              0             32
+-------------------------------------------------------------------------------
+SUM:                            15           3221             94          10176
+-------------------------------------------------------------------------------
+testtools/umock-c
+     205 text files.
+classified 205 filesDuplicate file check 205 files (181 known unique)Unique:      100 files                                               197 unique files.                              
+Counting:  100      17 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.37 s (519.4 files/s, 163065.0 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                    29           3676            215          23734
+C                               86           4687           4965          15027
+Markdown                        19           1993              0           3377
+CMake                           36            267            103            767
+DOS Batch                       10            154             88            398
+Bourne Shell                     9             34             28            125
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                           190          10815           5401          43434
+-------------------------------------------------------------------------------
+deps/azure-ctest
+      33 text files.
+classified 33 files      33 unique files.                              
+       5 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.08 s (361.8 files/s, 183240.3 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     5            359             15          12202
+C                               12            329             58           1164
+CMake                            4             43             17            132
+DOS Batch                        3             48             31            119
+Markdown                         1             25              0             58
+Bourne Shell                     3             12             11             53
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                            29            820            134          13734
+-------------------------------------------------------------------------------
+deps/testrunner
+      16 text files.
+classified 16 files      16 unique files.                              
+       1 file ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.07 s (218.4 files/s, 196438.7 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     3           3093             32           9784
+DOS Batch                        4             64             38            181
+CMake                            2             27              9             72
+C                                1             14              3             54
+Bourne Shell                     4             14             12             53
+Markdown                         1              9              0             32
+-------------------------------------------------------------------------------
+SUM:                            15           3221             94          10176
+-------------------------------------------------------------------------------
+provisioning_client/deps/RIoT
+     186 text files.
+classified 185 filesDuplicate file check 185 files (153 known unique)Unique:      100 files                                               154 unique files.                              
+Counting:  100      85 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.14 s (795.0 files/s, 160045.2 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C                               14            891           1875           5035
+C#                              28            714           1143           3716
+HTML                            24              0            789           3113
+C++                              9            263            278            962
+C/C++ Header                    25            247            605            882
+MSBuild script                   5              0             14            558
+CSS                              1             10             31            533
+Java                             3            167            301            483
+Maven                            1              5              0             68
+JavaScript                       1              1              0             29
+Markdown                         1              8              0             18
+XML                              1              0              0             10
+-------------------------------------------------------------------------------
+SUM:                           113           2306           5036          15407
+-------------------------------------------------------------------------------
+provisioning_client/deps/utpm
+     100 files     200 files     300 files     400 files     500 files     600 files     700 files     800 files     908 text files.
+classified 908 filesDuplicate file check 908 files (711 known unique)Unique:      100 files                                          Unique:      200 files                                          Unique:      300 files                                          Unique:      400 files                                          Unique:      500 files                                          Unique:      600 files                                          Unique:      700 files                                               838 unique files.                              
+Counting:  100Counting:  200Counting:  300Counting:  400Counting:  500Counting:  600Counting:  700Counting:  800     129 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=2.05 s (385.1 files/s, 111149.0 lines/s)
+---------------------------------------------------------------------------------------
+Language                             files          blank        comment           code
+---------------------------------------------------------------------------------------
+C                                      320          21185          21377          92176
+C/C++ Header                           180           9546           2933          47372
+Markdown                                75           5133              0           9517
+C++                                     24           1647            984           5427
+CMake                                  115            957            449           3172
+C#                                      14            471            293           1941
+DOS Batch                               25            336            198            885
+Bourne Shell                            28            179            170            560
+Windows Module Definition                1              0              0            297
+MSBuild script                           3              0             21            177
+JSON                                     2              2              0             24
+make                                     1              7             11              8
+---------------------------------------------------------------------------------------
+SUM:                                   788          39463          26436         161556
+---------------------------------------------------------------------------------------
+deps/c-utility
+     100 files     200 files     847 text files.
+classified 847 filesDuplicate file check 847 files (666 known unique)Unique:      100 files                                          Unique:      200 files                                          Unique:      300 files                                          Unique:      400 files                                          Unique:      500 files                                          Unique:      600 files                                               777 unique files.                              
+Counting:  100Counting:  200Counting:  300Counting:  400Counting:  500Counting:  600Counting:  700     132 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=1.45 s (505.3 files/s, 143916.2 lines/s)
+---------------------------------------------------------------------------------------
+Language                             files          blank        comment           code
+---------------------------------------------------------------------------------------
+C                                      299          19694          20205          82950
+C/C++ Header                           163           8536           2170          42720
+Markdown                                74           5132              0           9515
+C++                                     24           1647            984           5427
+CMake                                  106            870            422           2921
+C#                                      14            471            293           1941
+DOS Batch                               24            322            193            853
+Bourne Shell                            21            134            123            422
+Windows Module Definition                1              0              0            297
+MSBuild script                           3              0             21            177
+JSON                                     2              2              0             24
+make                                     1              7             11              8
+---------------------------------------------------------------------------------------
+SUM:                                   732          36815          24422         147255
+---------------------------------------------------------------------------------------
+testtools/ctest
+      33 text files.
+classified 33 files      33 unique files.                              
+       5 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.08 s (364.8 files/s, 184754.8 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     5            359             15          12202
+C                               12            329             58           1164
+CMake                            4             43             17            132
+DOS Batch                        3             48             31            119
+Markdown                         1             25              0             58
+Bourne Shell                     3             12             11             53
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                            29            820            134          13734
+-------------------------------------------------------------------------------
+testtools/testrunner
+      16 text files.
+classified 16 files      16 unique files.                              
+       1 file ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.07 s (217.0 files/s, 195148.2 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     3           3093             32           9784
+DOS Batch                        4             64             38            181
+CMake                            2             27              9             72
+C                                1             14              3             54
+Bourne Shell                     4             14             12             53
+Markdown                         1              9              0             32
+-------------------------------------------------------------------------------
+SUM:                            15           3221             94          10176
+-------------------------------------------------------------------------------
+testtools/umock-c
+     205 text files.
+classified 205 filesDuplicate file check 205 files (181 known unique)Unique:      100 files                                               197 unique files.                              
+Counting:  100      17 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.35 s (536.9 files/s, 168573.9 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                    29           3676            215          23734
+C                               86           4687           4965          15027
+Markdown                        19           1993              0           3377
+CMake                           36            267            103            767
+DOS Batch                       10            154             88            398
+Bourne Shell                     9             34             28            125
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                           190          10815           5401          43434
+-------------------------------------------------------------------------------
+deps/azure-ctest
+      33 text files.
+classified 33 files      33 unique files.                              
+       5 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.08 s (369.0 files/s, 186868.1 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     5            359             15          12202
+C                               12            329             58           1164
+CMake                            4             43             17            132
+DOS Batch                        3             48             31            119
+Markdown                         1             25              0             58
+Bourne Shell                     3             12             11             53
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                            29            820            134          13734
+-------------------------------------------------------------------------------
+deps/testrunner
+      16 text files.
+classified 16 files      16 unique files.                              
+       1 file ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.07 s (215.9 files/s, 194143.2 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     3           3093             32           9784
+DOS Batch                        4             64             38            181
+CMake                            2             27              9             72
+C                                1             14              3             54
+Bourne Shell                     4             14             12             53
+Markdown                         1              9              0             32
+-------------------------------------------------------------------------------
+SUM:                            15           3221             94          10176
+-------------------------------------------------------------------------------
+azure-uamqp-c
+     100 files     200 files     300 files     400 files     500 files     600 files     700 files     800 files     900 files    1000 files    1100 files    1373 text files.
+classified 1373 filesDuplicate file check 1373 files (871 known unique)Unique:      100 files                                          Unique:      200 files                                          Unique:      300 files                                          Unique:      400 files                                          Unique:      500 files                                          Unique:      600 files                                          Unique:      700 files                                          Unique:      800 files                                              1038 unique files.                              
+Counting:  100Counting:  200Counting:  300Counting:  400Counting:  500Counting:  600Counting:  700Counting:  800Counting:  900Counting:  1000     415 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=2.89 s (335.8 files/s, 110698.2 lines/s)
+---------------------------------------------------------------------------------------
+Language                             files          blank        comment           code
+---------------------------------------------------------------------------------------
+C                                      371          33049          32098         151489
+C/C++ Header                           252           9702           2498          45253
+Markdown                                93           7095              0          13406
+C++                                     24           1647            984           5427
+CMake                                  141           1064            509           3666
+C#                                      19            830            555           3561
+Smalltalk                                1            761             76           2120
+DOS Batch                               30            443            281           1155
+Bourne Shell                            28            185            202            595
+XML                                      1              1              0            298
+Windows Module Definition                1              0              0            297
+MSBuild script                           4              0             28            285
+XSD                                      1              0              0            119
+DTD                                      1             54            198             99
+make                                     2             14             22             25
+JSON                                     2              2              0             24
+---------------------------------------------------------------------------------------
+SUM:                                   971          54847          37451         227819
+---------------------------------------------------------------------------------------
+deps/azure-c-shared-utility
+     100 files     200 files     847 text files.
+classified 847 filesDuplicate file check 847 files (666 known unique)Unique:      100 files                                          Unique:      200 files                                          Unique:      300 files                                          Unique:      400 files                                          Unique:      500 files                                          Unique:      600 files                                               777 unique files.                              
+Counting:  100Counting:  200Counting:  300Counting:  400Counting:  500Counting:  600Counting:  700     132 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=1.43 s (511.1 files/s, 145569.4 lines/s)
+---------------------------------------------------------------------------------------
+Language                             files          blank        comment           code
+---------------------------------------------------------------------------------------
+C                                      299          19694          20205          82950
+C/C++ Header                           163           8536           2170          42720
+Markdown                                74           5132              0           9515
+C++                                     24           1647            984           5427
+CMake                                  106            870            422           2921
+C#                                      14            471            293           1941
+DOS Batch                               24            322            193            853
+Bourne Shell                            21            134            123            422
+Windows Module Definition                1              0              0            297
+MSBuild script                           3              0             21            177
+JSON                                     2              2              0             24
+make                                     1              7             11              8
+---------------------------------------------------------------------------------------
+SUM:                                   732          36815          24422         147255
+---------------------------------------------------------------------------------------
+testtools/ctest
+      33 text files.
+classified 33 files      33 unique files.                              
+       5 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.08 s (373.5 files/s, 189163.3 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     5            359             15          12202
+C                               12            329             58           1164
+CMake                            4             43             17            132
+DOS Batch                        3             48             31            119
+Markdown                         1             25              0             58
+Bourne Shell                     3             12             11             53
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                            29            820            134          13734
+-------------------------------------------------------------------------------
+testtools/testrunner
+      16 text files.
+classified 16 files      16 unique files.                              
+       1 file ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.07 s (220.7 files/s, 198472.7 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     3           3093             32           9784
+DOS Batch                        4             64             38            181
+CMake                            2             27              9             72
+C                                1             14              3             54
+Bourne Shell                     4             14             12             53
+Markdown                         1              9              0             32
+-------------------------------------------------------------------------------
+SUM:                            15           3221             94          10176
+-------------------------------------------------------------------------------
+testtools/umock-c
+     205 text files.
+classified 205 filesDuplicate file check 205 files (181 known unique)Unique:      100 files                                               197 unique files.                              
+Counting:  100      17 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.36 s (530.7 files/s, 166620.6 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                    29           3676            215          23734
+C                               86           4687           4965          15027
+Markdown                        19           1993              0           3377
+CMake                           36            267            103            767
+DOS Batch                       10            154             88            398
+Bourne Shell                     9             34             28            125
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                           190          10815           5401          43434
+-------------------------------------------------------------------------------
+deps/azure-ctest
+      33 text files.
+classified 33 files      33 unique files.                              
+       5 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.08 s (370.9 files/s, 187840.7 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     5            359             15          12202
+C                               12            329             58           1164
+CMake                            4             43             17            132
+DOS Batch                        3             48             31            119
+Markdown                         1             25              0             58
+Bourne Shell                     3             12             11             53
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                            29            820            134          13734
+-------------------------------------------------------------------------------
+deps/testrunner
+      16 text files.
+classified 16 files      16 unique files.                              
+       1 file ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.07 s (223.6 files/s, 201148.0 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     3           3093             32           9784
+DOS Batch                        4             64             38            181
+CMake                            2             27              9             72
+C                                1             14              3             54
+Bourne Shell                     4             14             12             53
+Markdown                         1              9              0             32
+-------------------------------------------------------------------------------
+SUM:                            15           3221             94          10176
+-------------------------------------------------------------------------------
+deps/azure-c-testrunnerswitcher
+      16 text files.
+classified 16 files      16 unique files.                              
+       1 file ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.07 s (223.0 files/s, 200594.7 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     3           3093             32           9784
+DOS Batch                        4             64             38            181
+CMake                            2             27              9             72
+C                                1             14              3             54
+Bourne Shell                     4             14             12             53
+Markdown                         1              9              0             32
+-------------------------------------------------------------------------------
+SUM:                            15           3221             94          10176
+-------------------------------------------------------------------------------
+deps/azure-ctest
+      33 text files.
+classified 33 files      33 unique files.                              
+       5 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.08 s (373.7 files/s, 189280.7 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     5            359             15          12202
+C                               12            329             58           1164
+CMake                            4             43             17            132
+DOS Batch                        3             48             31            119
+Markdown                         1             25              0             58
+Bourne Shell                     3             12             11             53
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                            29            820            134          13734
+-------------------------------------------------------------------------------
+deps/umock-c
+     205 text files.
+classified 205 filesDuplicate file check 205 files (181 known unique)Unique:      100 files                                               197 unique files.                              
+Counting:  100      17 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.36 s (521.2 files/s, 163637.6 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                    29           3676            215          23734
+C                               86           4687           4965          15027
+Markdown                        19           1993              0           3377
+CMake                           36            267            103            767
+DOS Batch                       10            154             88            398
+Bourne Shell                     9             34             28            125
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                           190          10815           5401          43434
+-------------------------------------------------------------------------------
+deps/azure-ctest
+      33 text files.
+classified 33 files      33 unique files.                              
+       5 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.08 s (373.1 files/s, 188990.9 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     5            359             15          12202
+C                               12            329             58           1164
+CMake                            4             43             17            132
+DOS Batch                        3             48             31            119
+Markdown                         1             25              0             58
+Bourne Shell                     3             12             11             53
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                            29            820            134          13734
+-------------------------------------------------------------------------------
+deps/testrunner
+      16 text files.
+classified 16 files      16 unique files.                              
+       1 file ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.07 s (223.2 files/s, 200770.5 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     3           3093             32           9784
+DOS Batch                        4             64             38            181
+CMake                            2             27              9             72
+C                                1             14              3             54
+Bourne Shell                     4             14             12             53
+Markdown                         1              9              0             32
+-------------------------------------------------------------------------------
+SUM:                            15           3221             94          10176
+-------------------------------------------------------------------------------
+azure-umqtt-c
+     100 files     200 files     300 files     400 files     500 files     600 files     700 files     800 files     920 text files.
+classified 920 filesDuplicate file check 920 files (716 known unique)Unique:      100 files                                          Unique:      200 files                                          Unique:      300 files                                          Unique:      400 files                                          Unique:      500 files                                          Unique:      600 files                                          Unique:      700 files                                               841 unique files.                              
+Counting:  100Counting:  200Counting:  300Counting:  400Counting:  500Counting:  600Counting:  700Counting:  800     150 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=1.99 s (391.0 files/s, 110019.9 lines/s)
+---------------------------------------------------------------------------------------
+Language                             files          blank        comment           code
+---------------------------------------------------------------------------------------
+C                                      311          20969          21141          89006
+C/C++ Header                           168           8594           2180          42936
+Markdown                                78           5304              0           9887
+C++                                     24           1647            984           5427
+CMake                                  118            954            463           3159
+C#                                      14            471            293           1941
+DOS Batch                               28            412            258           1113
+Bourne Shell                            28            175            172            583
+Windows Module Definition                1              0              0            297
+MSBuild script                           3              0             21            177
+JSON                                     2              2              0             24
+make                                     2             14             23             24
+---------------------------------------------------------------------------------------
+SUM:                                   777          38542          25535         154574
+---------------------------------------------------------------------------------------
+deps/c-utility
+     100 files     200 files     847 text files.
+classified 847 filesDuplicate file check 847 files (666 known unique)Unique:      100 files                                          Unique:      200 files                                          Unique:      300 files                                          Unique:      400 files                                          Unique:      500 files                                          Unique:      600 files                                               777 unique files.                              
+Counting:  100Counting:  200Counting:  300Counting:  400Counting:  500Counting:  600Counting:  700     132 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=1.43 s (512.7 files/s, 146042.6 lines/s)
+---------------------------------------------------------------------------------------
+Language                             files          blank        comment           code
+---------------------------------------------------------------------------------------
+C                                      299          19694          20205          82950
+C/C++ Header                           163           8536           2170          42720
+Markdown                                74           5132              0           9515
+C++                                     24           1647            984           5427
+CMake                                  106            870            422           2921
+C#                                      14            471            293           1941
+DOS Batch                               24            322            193            853
+Bourne Shell                            21            134            123            422
+Windows Module Definition                1              0              0            297
+MSBuild script                           3              0             21            177
+JSON                                     2              2              0             24
+make                                     1              7             11              8
+---------------------------------------------------------------------------------------
+SUM:                                   732          36815          24422         147255
+---------------------------------------------------------------------------------------
+testtools/ctest
+      33 text files.
+classified 33 files      33 unique files.                              
+       5 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.08 s (364.0 files/s, 184334.7 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     5            359             15          12202
+C                               12            329             58           1164
+CMake                            4             43             17            132
+DOS Batch                        3             48             31            119
+Markdown                         1             25              0             58
+Bourne Shell                     3             12             11             53
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                            29            820            134          13734
+-------------------------------------------------------------------------------
+testtools/testrunner
+      16 text files.
+classified 16 files      16 unique files.                              
+       1 file ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.07 s (217.8 files/s, 195862.1 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     3           3093             32           9784
+DOS Batch                        4             64             38            181
+CMake                            2             27              9             72
+C                                1             14              3             54
+Bourne Shell                     4             14             12             53
+Markdown                         1              9              0             32
+-------------------------------------------------------------------------------
+SUM:                            15           3221             94          10176
+-------------------------------------------------------------------------------
+testtools/umock-c
+     205 text files.
+classified 205 filesDuplicate file check 205 files (181 known unique)Unique:      100 files                                               197 unique files.                              
+Counting:  100      17 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.37 s (517.4 files/s, 162429.1 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                    29           3676            215          23734
+C                               86           4687           4965          15027
+Markdown                        19           1993              0           3377
+CMake                           36            267            103            767
+DOS Batch                       10            154             88            398
+Bourne Shell                     9             34             28            125
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                           190          10815           5401          43434
+-------------------------------------------------------------------------------
+deps/azure-ctest
+      33 text files.
+classified 33 files      33 unique files.                              
+       5 files ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.08 s (366.6 files/s, 185658.5 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     5            359             15          12202
+C                               12            329             58           1164
+CMake                            4             43             17            132
+DOS Batch                        3             48             31            119
+Markdown                         1             25              0             58
+Bourne Shell                     3             12             11             53
+C++                              1              4              2              6
+-------------------------------------------------------------------------------
+SUM:                            29            820            134          13734
+-------------------------------------------------------------------------------
+deps/testrunner
+      16 text files.
+classified 16 files      16 unique files.                              
+       1 file ignored.
+
+github.com/AlDanial/cloc v 1.74  T=0.07 s (219.5 files/s, 197409.8 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                     3           3093             32           9784
+DOS Batch                        4             64             38            181
+CMake                            2             27              9             72
+C                                1             14              3             54
+Bourne Shell                     4             14             12             53
+Markdown                         1              9              0             32
+-------------------------------------------------------------------------------
+SUM:                            15           3221             94          10176
+-------------------------------------------------------------------------------
