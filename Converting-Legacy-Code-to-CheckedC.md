@@ -1,6 +1,3 @@
-### Tips for Converting Legacy Code
-
-
 ## Convert Included Headers First
 Before doing any other conversion, change the included standard library headers to be the checked versions of these headers, e.g. `stdlib_checked.h`. There is a script called `update-includes.py` in the `checked-c-convert` utilities folder that will convert all the standard headers included in a list of input files.
 
