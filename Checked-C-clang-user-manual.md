@@ -37,6 +37,9 @@ If you are using `#pragma CHECKED_SCOPE ON` at the top-level of a C file to requ
 
 If you want to use easy-to-read names for your Checked C types and keywords (such as `array_ptr` instead of `_Array_ptr`) use `#include <stdchecked.h>`.   This include file is also already on your clang system include path.  You can only use this header file if your code doesn't use an easy-to-read name as an identifier (`ptr` is a popular identifier name).  
 
+## Further Tips for Converting Legacy Codebases from C to CheckedC
+The checkedC language repo contains a [wiki page with tips for converting legacy codebases](https://github.com/Microsoft/checkedc/wiki/Legacy-Conversion-Tips).
+
 ### Runtime checking failures
 If bounds checking or other Checked C runtime checks fail, your program will execute an illegal instruction.  You can use C signal handling to catch the illegal instruction signal and have your program exit gracefully.  For example:
 ```
@@ -103,3 +106,4 @@ The compiler uses the static analysis for checking of bounds declarations to che
 Checked C introduces a `dynamic_check(e)`expression that always checks that `e` is true at runtime.  If it fails, the program exits with a runtime failure.  Unlike asserts, this expression is never removed.   The compiler will warn if it proves that `e` will always be false.  You can disable this warning with
 
 - `-Wno-checkedc`
+
