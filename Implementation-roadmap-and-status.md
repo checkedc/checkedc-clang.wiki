@@ -93,7 +93,7 @@ For a list of work items, see the [runtime checking work stream milestone](https
 |Insertion of null checks at memory accesses|Complete|
 |Insertion of null checks for pointer arithmetic|Not started|
 |Infer bounds for simple expressions|In-progress: still need to handle current_expr_value, compound literals, and a few corner cases|
-|Handle side-effects that affect bounds|Not started|
+|Handle side-effects that affect bounds|In-progress|
 |Insertion of bounds checks|Complete except for expressions that need bounds inference|
 |Dynamic_bounds_cast operator checks|Complete|
 |Checking pointer arithmetic for overflow|Not started - not clear if it should be postponed for now}
