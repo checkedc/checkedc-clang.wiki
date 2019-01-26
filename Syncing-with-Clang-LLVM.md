@@ -8,9 +8,9 @@ We point the `baseline` branch at the clean Clang/LLVM revision in each reposito
 
 ## Current Revision
 
-As of December 2, 2017, the sources are just before the branch for Release 5.0.1 of LLVM/clang, which is currently undergoing release candidate testing.  The SVN revisions are from Nov. 1, 2017 and are:
-- llvm: r317154 (Git revision 77c58f0a)
-- clang: r317150 (Git revision ad9b4c40)
+As of January 25, 2019, the sources are just after the branch for Release 8.0.0 of LLVM/clang, which is currently undergoing release candidate testing.  The SVN revisions are from Jan. 16, 2019 and are:
+- llvm: r351275 (Git revision 0e3399be)
+- clang: r351272(Git revision ef32d168)
 
 ## Discovering Revisions
 
