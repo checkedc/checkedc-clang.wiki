@@ -31,6 +31,7 @@ The language features are divided into features in the version 1 subset and feat
 |Checking correctness of bounds declarations|
 |Restrict taking addresses of variables used in bounds     |
 |Restrict taking addresses of members used in member bounds| 
+|Checked for undefined order of evaluation issues.|
 
 Checked blocks and the top-level pragma for checked blocks ensure that code is only using checked pointer arrays.  The `dynamic_check` operator is for cases where the limits of static checking in Checked C have been reached
 
@@ -42,8 +43,6 @@ Checked blocks and the top-level pragma for checked blocks ensure that code is o
 |Where clauses|
 |Flow-sensitive bounds declarations.|
 |Pointers directly to array_ptrs (this leads to issues with aliasing).|
-|Checked for undefined order of evaluation issues.|
-
 
 # Work streams for Version 1 Implementation
 
