@@ -143,7 +143,7 @@ _For_any(A, B, C) _Exists<struct Fn<_, A, C> > compose(_Exists<struct Fn<_, A, B
   // Assertion failed: getOperand(0)->getType() == cast<PointerType>(getOperand(1)->getType())->getElementType() && "Ptr
   // must be a pointer to Val type!", file C:\cygwin64\home\t-abniet\src\llvm\lib\IR\Instructions.cpp, line 1210
 
-  pack (_Exists(E, struct Fn<E, A, C>)) res = composeFn;
+  pack _Exists(E, struct Fn<E, A, C>) res = composeFn;
   return res;
 }
 ```
