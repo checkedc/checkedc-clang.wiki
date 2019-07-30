@@ -3,7 +3,7 @@
 
 This design doc describes a proposal to add existential types to CheckedC (specifically, existentially-quantified structs). The goal of existential structs is to make certain idioms (e.g. callbacks) that currently require unsafe `void *` casts in C, safe in CheckedC.
 
-## Example (Abstract Sets)
+## Example 1: Abstract Sets
 
 We start by showing an example of how existential structs can be used to keep implementation details hidden from the user of an ADT. Specifically, we implement a set of ints where the representation type remains abstract.
 
