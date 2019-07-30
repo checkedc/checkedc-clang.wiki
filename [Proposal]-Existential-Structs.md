@@ -100,6 +100,7 @@ Now for `unpack`:
   * `unpack(E<E<C<_, _>>>) = E<C<T, _>>` (`T` is fresh)
   * `unpack(E<C<int, _>>) = C<int, U>` (`U` is fresh)
   * `unpack(IntSet<int>) // error: only existentials can be unwrapped`
-  * `unpack(E<IntSet<int>>) // error: need at least one abstract type argument to unwrap`
+  * `unpack(E<IntSet<int>>) // error: need at least one abstract type argument to unpack`
 
+`unpack` takes an existential type that containing within it a generic with at least one abstract type argument, and returns the same time where the outermost `_Exists<>` has been removed _and_ the leftmost abstract type argument is replaced by a fresh type variable.
 
