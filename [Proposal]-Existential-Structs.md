@@ -140,12 +140,11 @@ _For_any(A, B, C) _Exists<struct Fn<_, A, C> > compose(_Exists<struct Fn<_, A, B
   struct Fn<struct ComposeEnv<E1, E2, A, B, C>, A, C> composeFn;
   composeFn.env = composeEnv;
   composeFn.eval = composeEval<E1, E2, A, B, C>; // TODO: this step currently fails with the error below (need to fix)
+  // Assertion failed: getOperand(0)->getType() == cast<PointerType>(getOperand(1)->getType())->getElementType() && "Ptr
+  // must be a pointer to Val type!", file C:\cygwin64\home\t-abniet\src\llvm\lib\IR\Instructions.cpp, line 1210
 
   return pack(composeFn);
 }
-
-Assertion failed: getOperand(0)->getType() == cast<PointerType>(getOperand(1)->getType())->getElementType() && "Ptr must be a pointer to Val type!", file C:\cygwin64\home\t-abniet\src\llvm\lib\IR\Instructions.cpp, line 1210
- #0 0x00007ff620b9a44c (C:\cygwin64\home\t-abniet\src\llvm-obj\Debug\bin\clang.exe+0x3f8a44c)
 ```
 
 
