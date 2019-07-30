@@ -83,5 +83,22 @@ setOp(set); // allowed
 
 To access the set's fields, we first need to _unpack_ it.
 
-## Type of `pack` and `unpack`
-The type of `pack` cannot be written down with CheckedC types, but `pack` takes a value of type `C<a1, ..., a_n, a_{n+1}, ..., a_m>` where `a_1, ... a_n` are all abstract (i.e. `_`) and `a_{n+1}, ..., a_m` are not abstract.
+## Types of `pack` and `unpack`
+The types of `pack` and `unpack` cannot be written down with CheckedC types (it'd require higher-kinded types), but we can explain informally what they are.
+
+`pack` and `unpack` both operate on values of generic types. Given a generic `C<T_1, ..., T_n>` with `n` type arguments, fully-instantiated values of the type `C` can be packed and unpacked up to `n` times.
+
+Below we use `E` as an abbreviation for `_Exists`. Here are some `pack` examples showing the argument and return types:
+  * `pack(IntSet<struct List *>) = E<IntSet<_>>`
+  * `pack(IntSet<int>) = E<IntSet<_>>` notice how both the list-based and bitset-based representations are mapped to the same existential
+  * `pack(E<IntSet<_>>) // error: need at least one non-abstract type argument to create existential`
+  * `pack(C<A_1, ..., A_n>) = E<C<_, ..., A_n>>`
+  * `pack(E<C<_, A_2, ..., A_n>>) = E<E<C<_, _, ..., A_n>>>`
+  * `pack(E<E<...E<C<_1, ..., _{n - 1}, A_n>>...>>) = E<...E<C<_1, ..., _n>>...>` (`pack` iterated `n` times)
+
+Now for `unpack`:
+  * `unpack(E<IntSet<_>>) = IntSet<T>` where `T` is a fresh type variable
+
+
+`pack` takes a value of a type that has already been packed 0 or more times, and returns a type that has been 
+If `E` stands for `_Exists`, `pack` takes a value of type `E_1<E_2>`
