@@ -51,9 +51,9 @@ listSet.add = add;
 listSet.rem = rem;
 ```
 
-3) Invoke a _pack_ builtin function that _hides_ the type of the witness, giving the now-packed witness an existential type.
+3) Invoke a _pack_ syntactic form that _hides_ the type of the witness, giving the now-packed witness an existential type.
 ```C
-struct _Exists<IntSet<_> > set = pack(listSet);
+pack _Exists(T, struct IntSet<T>) set = listSet;
 ```
 
 Notice that the inner type of `set` is `IntSet<_>` and not `IntSet<struct List *>` like listSet.
@@ -80,7 +80,7 @@ setOp(set); // allowed
 To access the set's fields, we first need to _unpack_ it.
 
 ```C
-struct IntSet<T> intSet = unpack(set);
+unpack (T, IntSet<T>) intSet = set;
 T rep2; // error: `T` is an incomplete type
 T *rep = intSet.rep;
 (*rep)->head; // error: `T` has no field `head` (even though the underlying type `struct List *` does)
@@ -93,15 +93,15 @@ int found2 = intSet.find(intSet.rep, 42); // found2 == 0
 In the snippet above, `T` is a user-written type variable whose scope starts after the `unpack` and extends until the end of the current scope:
 ```C
 {
-  struct IntSet<T> intSet = unpack(set);
+  unpack (T, IntSet<T>) set1 = set;
   T *rep = intSet.rep; // allowed since T is in scope
 }
 T *rep; // error: T is not in scope 
 ```
 Multiple `unpacks` produce incompatible types:
 ```C
-struct IntSet<T> intSet = unpack(set);
-struct IntSet<U> intSet2 = unpack(set);
+unpack (T, IntSet<T>) intSet = set;
+unpack (U, IntSet<U>) intSet2 = set;
 intSet.add(intSet.rep, 42); // allowed: types are consistent
 intSet.add(intSet2.rep, 42); // error: expected argument of type `T *` but got `U *`
 ```
@@ -130,8 +130,8 @@ _For_any(Env1, Env2, A, B, C) C* composeEval(struct ComposeEnv<Env1, Env2, A, B,
 }
 
 _For_any(A, B, C) _Exists<struct Fn<_, A, C> > compose(_Exists<struct Fn<_, A, B> > f1, _Exists<struct Fn<_, B, C> > f2) {
-  struct Fn<E1, A, B> unpackF1 = unpack(f1);
-  struct Fn<E2, B, C> unpackF2 = unpack(f2);
+  unpack (E1, struct Fn<E1, A, B>) unpackF1 = f1;
+  unpack (E2, struct Fn<E2, B, C>) unpackF2 = f2;
 
   struct ComposeEnv<E1, E2, A, B, C> composeEnv;
   composeEnv.fn1 = unpackF1;
@@ -143,7 +143,8 @@ _For_any(A, B, C) _Exists<struct Fn<_, A, C> > compose(_Exists<struct Fn<_, A, B
   // Assertion failed: getOperand(0)->getType() == cast<PointerType>(getOperand(1)->getType())->getElementType() && "Ptr
   // must be a pointer to Val type!", file C:\cygwin64\home\t-abniet\src\llvm\lib\IR\Instructions.cpp, line 1210
 
-  return pack(composeFn);
+  pack (_Exists(E, struct Fn<E, A, C>)) res = composeFn;
+  return res;
 }
 ```
 
