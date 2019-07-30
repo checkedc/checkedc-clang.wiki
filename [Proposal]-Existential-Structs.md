@@ -106,6 +106,45 @@ intSet.add(intSet.rep, 42); // allowed: types are consistent
 intSet.add(intSet2.rep, 42); // error: expected argument of type `T *` but got `U *`
 ```
 
+## Example 2: Closures
+
+Closures can be represented via a mixture of existential and generic structs.
+
+```C
+struct Fn _ForAny(Env, From, To) {
+  Env *env;
+  To*(*eval)(Env *env, From *from)
+};
+
+struct ComposeEnv _For_any(Env1, Env2, A, B, C) {
+  struct Fn<Env1, A, B> fn1;
+  struct Fn<Env2, B, C> fn2;
+};
+
+_For_any(Env1, Env2, A, B, C) C* composeEval(struct ComposeEnv<Env1, Env2, A, B, C> *env, A *a) {
+  struct Fn<Env, A, B> fn1 = env->fn1;
+  struct Fn<Env, B, C> fn2 = env->fn2;
+  B *b = fn1->eval(fn1->env, a);
+  C *c = fn2->eval(fn2->env, b);
+  return c;
+}
+
+_For_any(A, B, C) _Exists<struct Fn<_, A, C> > compose(_Exists<struct Fn<_, A, B> > f1, _Exists<struct Fn<_, B, C> > f2) {
+  struct Fn<E1, A, B> = unpackF1 = unpack(f1);
+  struct Fn<E2, B, C> = unpackF2 = unpack(f2);
+
+  struct Fn<struct ComposeEnv<E1, E2, A, B, C>, A, C> composeFn;
+  struct ComposeEnv<E1, E2, A, B, C> composeEnv;
+  composeEnv.fn1 = unpackF1;
+  composeEnv.fn2 = unpackF2.
+
+  composeFn.env = composeEnv;
+  composeFn.eval = composeEval<E1, E2, A, B, C>; // TODO: verify that we can take pointers of function specializations
+
+  return pack(composeFn);
+}
+```
+
 ## Types of `pack` and `unpack`
 The types of `pack` and `unpack` cannot be written down with CheckedC types (it'd require higher-kinded types), but we can explain informally what they are.
 
