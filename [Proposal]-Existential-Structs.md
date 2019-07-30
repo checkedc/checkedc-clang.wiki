@@ -133,11 +133,11 @@ _For_any(A, B, C) _Exists<struct Fn<_, A, C> > compose(_Exists<struct Fn<_, A, B
   struct Fn<E1, A, B> unpackF1 = unpack(f1);
   struct Fn<E2, B, C> unpackF2 = unpack(f2);
 
-  struct Fn<struct ComposeEnv<E1, E2, A, B, C>, A, C> composeFn;
   struct ComposeEnv<E1, E2, A, B, C> composeEnv;
   composeEnv.fn1 = unpackF1;
   composeEnv.fn2 = unpackF2.
 
+  struct Fn<struct ComposeEnv<E1, E2, A, B, C>, A, C> composeFn;
   composeFn.env = composeEnv;
   composeFn.eval = composeEval<E1, E2, A, B, C>; // TODO: verify that we can take pointers of function specializations
 
