@@ -1,6 +1,3 @@
-[Proposal] Existential Structs
-==============================
-
 This design doc describes a proposal to add existential types to CheckedC (specifically, existentially-quantified structs). The goal of existential structs is to make certain idioms (e.g. callbacks) that currently require unsafe `void *` casts in C, safe in CheckedC.
 
 ## Example 1: Abstract Sets
