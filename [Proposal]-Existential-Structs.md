@@ -77,8 +77,18 @@ _Exists<struct IntSet<_> > set2 = set; // allowed
 void setOp(_Exists<struct IntSet<_> > setArg) {}
 setOp(set); // allowed
 ```
-
 To access the set's fields, we first need to _unpack_ it.
+
+```C
+struct IntSet<T> intSet = unpack(set);
+T rep2; // error: `T` is an incomplete type
+T *rep = intSet.rep;
+(*rep)->head; // error: `T` has no field `head` (even though the underlying type `struct List *` does)
+intSet.add(intSet.rep, 42);
+int found = intSet.find(intSet.rep, 42); // found == 1
+intSet.rem(intSet.rep, 42); 
+int found2 = intSet.find(intSet.rep, 42); // found2 == 0
+```
 
 ## Types of `pack` and `unpack`
 The types of `pack` and `unpack` cannot be written down with CheckedC types (it'd require higher-kinded types), but we can explain informally what they are.
