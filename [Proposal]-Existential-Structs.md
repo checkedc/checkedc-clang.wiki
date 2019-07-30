@@ -4,7 +4,7 @@ This design doc describes a proposal to add existential types to CheckedC (speci
 
 We start by showing an example of how existential structs can be used to keep implementation details hidden from the user of an ADT. Specifically, we implement a set of ints where the representation type remains abstract.
 
-### Creating Existentials (Packing)
+### Creating Existentials (`pack`)
 Creating an existential struct is a three-step process.
 
 1) Define a corresponding generic struct.
@@ -62,7 +62,7 @@ This is the core feature of existential types: keeping the representation type h
 
 Pack is a language-builtin, not a true function, so its implementation requires compiler support.
 
-### Using Existentials (Unpacking)
+### Using Existentials (`unpack`)
 Once we have a value of type `_Exists<IntSet<_> >`, how do we use it?
 
 First, note that we _cannot_ access any of `set`'s fields directly:
