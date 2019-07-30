@@ -130,8 +130,8 @@ _For_any(Env1, Env2, A, B, C) C* composeEval(struct ComposeEnv<Env1, Env2, A, B,
 }
 
 _For_any(A, B, C) _Exists<struct Fn<_, A, C> > compose(_Exists<struct Fn<_, A, B> > f1, _Exists<struct Fn<_, B, C> > f2) {
-  struct Fn<E1, A, B> = unpackF1 = unpack(f1);
-  struct Fn<E2, B, C> = unpackF2 = unpack(f2);
+  struct Fn<E1, A, B> unpackF1 = unpack(f1);
+  struct Fn<E2, B, C> unpackF2 = unpack(f2);
 
   struct Fn<struct ComposeEnv<E1, E2, A, B, C>, A, C> composeFn;
   struct ComposeEnv<E1, E2, A, B, C> composeEnv;
