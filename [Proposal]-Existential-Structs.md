@@ -93,9 +93,13 @@ Below we use `E` as an abbreviation for `_Exists`. Here are some `pack` examples
   * `pack(E<C<_, A_2, ..., A_n>>) = E<E<C<_, _, ..., A_n>>>`
   * `pack(E<E<...E<C<_1, ..., _{n - 1}, A_n>>...>>) = E<...E<C<_1, ..., _n>>...>` (`pack` iterated `n` times)
 
+That is, `pack` takes a generic type that has been packed 0 or more times _and_ has at least one non-abstract type argument, and returns the same generic type wrapped by the `_Exists<>` constructor one extra time _and_ turns the leftmost non-abstract type argument into an abstract type argument.
+
 Now for `unpack`:
-  * `unpack(E<IntSet<_>>) = IntSet<T>` where `T` is a fresh type variable
+  * `unpack(E<IntSet<_>>) = IntSet<T>` (`T` is fresh)
+  * `unpack(E<E<C<_, _>>>) = E<C<T, _>>` (`T` is fresh)
+  * `unpack(E<C<int, _>>) = C<int, U>` (`U` is fresh)
+  * `unpack(IntSet<int>) // error: only existentials can be unwrapped`
+  * `unpack(E<IntSet<int>>) // error: need at least one abstract type argument to unwrap`
 
 
-`pack` takes a value of a type that has already been packed 0 or more times, and returns a type that has been 
-If `E` stands for `_Exists`, `pack` takes a value of type `E_1<E_2>`
