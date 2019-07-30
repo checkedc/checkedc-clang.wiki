@@ -90,6 +90,22 @@ intSet.rem(intSet.rep, 42);
 int found2 = intSet.find(intSet.rep, 42); // found2 == 0
 ```
 
+In the snippet above, `T` is a user-written type variable whose scope starts after the `unpack` and extends until the end of the current scope:
+```C
+{
+  struct IntSet<T> intSet = unpack(set);
+  T *rep = intSet.rep; // allowed since T is in scope
+}
+T *rep; // error: T is not in scope 
+```
+Multiple `unpacks` produce incompatible types:
+```C
+struct IntSet<T> intSet = unpack(set);
+struct IntSet<U> intSet2 = unpack(set);
+intSet.add(intSet.rep, 42); // allowed: types are consistent
+intSet.add(intSet2.rep, 42); // error: expected argument of type `T *` but got `U *`
+```
+
 ## Types of `pack` and `unpack`
 The types of `pack` and `unpack` cannot be written down with CheckedC types (it'd require higher-kinded types), but we can explain informally what they are.
 
