@@ -57,7 +57,7 @@ listSet.rem = rem;
 
 3) Invoke a _pack_ syntactic form that _hides_ the type of the witness, giving the now-packed witness an existential type.
 ```C
-pack _Exists(T, struct IntSet<T>) set = listSet;
+pack _Exists<struct IntSet<_> > set = listSet;
 ```
 
 Notice that the inner type of `set` is `IntSet<_>` and not `IntSet<struct List *>` like listSet.
