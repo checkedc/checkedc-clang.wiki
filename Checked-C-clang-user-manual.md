@@ -1,8 +1,4 @@
-This page describes how to use the Checked C version of clang. 
-
-The Checked C version of clang is **not recommended for production use**.   The implementation of the Checked C extension is incomplete, with some runtime checks and a lot of the static checking not implemented [yet](https://github.com/Microsoft/checkedc-clang/wiki/Missing-runtime-and-static-checks).
-
-The compiler is quite similar to version 6.0.0 of clang, except that we haven't applied fixes made during the stabilization period of 6.0.0 (after the branch for 6.0.0 was taken).
+This page describes how to use the Checked C version of clang.  The compiler is quite similar to version 8.0.0 of clang, except that we haven't applied fixes made during the stabilization period of 8.0.0 (after the branch for 8.0.0 was taken).
 
 ## Getting started
 
