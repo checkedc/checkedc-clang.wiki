@@ -16,7 +16,7 @@ If the Checked C version of clang has been added to your path, use the following
 
 For example, to compile the LLVM test suite file MultiSource/Benchmarks/Olden/bh/args.c, run:
 
-`clang checkedc-llvm-test-suite/MultiSource/Benchmarks/Olden/bh`
+`clang checkedc-llvm-test-suite/MultiSource/Benchmarks/Olden/bh/args.c`
 
 If you have the checkedc-clang repo checked out and built at `BUILD_DIR`, run:
 
