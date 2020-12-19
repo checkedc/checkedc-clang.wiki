@@ -25,13 +25,3 @@ checking to real-world C programs.   The implementation roadmap and status are
 |Debug X64 Windows| Checked C and clang regression tests| ![Debug X64 Windows status](https://msresearch.visualstudio.com/_apis/public/build/definitions/f6454e27-a46c-49d9-8453-29d89d53d2f9/205/badge)|
 |Debug X64 Linux  | Checked C and clang regression tests| ![Debug X64 Linux status](https://msresearch.visualstudio.com/_apis/public/build/definitions/f6454e27-a46c-49d9-8453-29d89d53d2f9/217/badge)|
 |Release X64 Linux| Checked C, clang, and LLVM nightly tests|![Release X64 Linux status](https://msresearch.visualstudio.com/_apis/public/build/definitions/f6454e27-a46c-49d9-8453-29d89d53d2f9/238/badge)
-
-## Contributions
-
-We welcome contributions to the checkedc-clang repository, and/or any of the supporting tools in the repository!
-Please follow the guidelines below while submitting PRs:
-- Please submit multiple small PRs rather than one massive PR because small PRs are easier to review than larger ones.
-- Before submitting a PR, please ensure that it passes all build and test requirements both both in Linux and Windows.
-- Suppose you have a PR that contains changes to the compiler and to a tool, please place the changes to the compiler and the changes to the tool in two separate PRs.
-
-From our side, we assure you that we will not squash-merge your PRs in a way that erases your commit history.
