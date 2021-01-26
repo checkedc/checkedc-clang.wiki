@@ -8,7 +8,7 @@ ninja -v check-clang-unit 2>&1 | tee log
 ```
 
 
-2. Let's say the following `clang-unit` tests is failing:
+2. Let's say the following `clang-unit` test is failing:
 ```
 Failed Tests (1):
   Clang-Unit :: ASTMatchers/./ASTMatchersTests/ASTMatchersTests/ASTMatchersTest.IgnoringParens/0
