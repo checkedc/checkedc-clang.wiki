@@ -1,6 +1,6 @@
 ## Welcome
 
-Welcome to the SSDP checkedc-llvm-project wiki!  The SSDP forkof Checked C is extending C with checking to detect or prevent common programming errors such as null pointer dereferences or out-of-bounds memory accesses.  This repo contains a version of clang that is being modified to support Checked C.
+Welcome to the Secure Software Development Project checkedc-llvm-project wiki!. The SSDP fork of Checked C is extending C with checking to detect or prevent common programming errors such as null pointer dereferences or out-of-bounds memory accesses.  This repo contains a version of clang that is being modified to support Checked C.
 
 This wiki contains information specific to the SSDP fork of the Checked C clang implementation.  For information on the SSDP fork of the Checked C extension, see the [SSDP Checked C wiki](https://github.com/secure-sw-dev/checkedc/wiki).
 
