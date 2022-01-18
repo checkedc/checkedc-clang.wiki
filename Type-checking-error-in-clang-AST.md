@@ -1,4 +1,4 @@
-This page describes the resulting AST and the behavior of clang when a type checking error occurs. We have created this page after fixing the following issue: [[Type-checking error leads to compiler crash|https://github.com/Microsoft/checkedc-clang/issues/291]]
+This page describes the resulting AST and the behavior of clang when a type checking error occurs. We have created this page after fixing the following issue: [[Type-checking error leads to compiler crash|https://github.com/secure-sw-dev/checkedc-llvm-project/issues/291]]
 
 Long story short, when clang encounters a type-checking error, it still tries to build the full AST to the best of its knowledge. Additionally, there is not an easy way to detect whether the type-checking error occurred only by looking at the resulting of dumping the AST with -ast-dump.
 

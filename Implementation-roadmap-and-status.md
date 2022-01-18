@@ -66,8 +66,7 @@ experience that testing and converting code is taking about twice as long as imp
 
 ## Syntax work stream
 
-This work stream covers parsing and typechecking new language features, as well as some additional semantic analysis.
-For a list of work items, see the [Syntax work stream milestone](https://github.com/Microsoft/checkedc-clang/milestone/5).
+This work stream covers parsing and typechecking new language features, as well as some additional semantic analysis.).
 
 |Language feature|Status|
 |-------|------|
@@ -84,8 +83,6 @@ For a list of work items, see the [Syntax work stream milestone](https://github.
 |Checking redeclarations|Complete|
 
 ## Runtime checking work stream
-
-For a list of work items, see the [runtime checking work stream milestone](https://github.com/Microsoft/checkedc-clang/milestone/11).
 
 |Language feature|Status|
 |----------------|------|
