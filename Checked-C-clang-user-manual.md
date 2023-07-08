@@ -1,4 +1,4 @@
-This page describes how to use the Secure Software Development Project Checked C version of clang.  The compiler is quite similar to version 12.0.0 of clang.
+This page describes how to use the Checked C version of clang.  The compiler is quite similar to version 12.0.0 of clang.
 
 ## Getting started
 
