@@ -9,12 +9,6 @@ Welcome to the checkedc-llvm-project wiki!.  Checked C extends C with checking t
 - The [Implementation Notes](https://github.com/secure-sw-dev/checkedc/wiki/Implementation-roadmap-and-status) describe the implementation of Checked C
    in LLVM\clang.
 
-## Compiler development status
-
-We are implementing a subset of the Checked C extension that can be used to add bounds
-checking to real-world C programs.   The implementation roadmap and status are 
-[here](https://github.com/checkedc/checkedc-llvm-project/wiki/Implementation-roadmap-and-status).
-
 ## Build status
 
 Automated builds are currently not available.
