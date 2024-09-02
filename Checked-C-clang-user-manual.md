@@ -27,14 +27,14 @@ If you have a copy of the Checked C repo and clang is on your path, just go to t
 
 ### Header files
 
-There are Checked C versions of the [C standard library headers](https://github.com/secure-sw-dev/checkedc/tree/master/include).  These redeclare existing C functions with bounds-safe interfaces that describe their expected behavior.  These are already on your clang system include path, so you don't need to do anything to add it to your include path.
+There are Checked C versions of the [C standard library headers](https://github.com/checkedc/checkedc/tree/master/include).  These redeclare existing C functions with bounds-safe interfaces that describe their expected behavior.  These are already on your clang system include path, so you don't need to do anything to add it to your include path.
 
 If you are using `#pragma CHECKED_SCOPE ON` at the top-level of a C file to require only checked types to be used, you should include the checked header files _before_ your top-level `#pragma CHECKED_SCOPE ON` pragma (we haven't implemented pushing/popping CHECKED_SCOPE pragmas yet, and each header file ends with `#pragma CHECKED_SCOPE OFF`).
 
 If you want to use easy-to-read names for your Checked C types and keywords (such as `array_ptr` instead of `_Array_ptr`) use `#include <stdchecked.h>`.   This include file is also already on your clang system include path.  You can only use this header file if your code doesn't use an easy-to-read name as an identifier (`ptr` is a popular identifier name).  
 
 ## Further Tips for Converting Legacy Codebases from C to CheckedC
-The checkedC language repo contains a [wiki page with tips for converting legacy codebases](https://github.com/secure-sw-dev/checkedc/wiki/Legacy-Conversion-Tips).
+The checkedC language repo contains a [wiki page with tips for converting legacy codebases](https://github.com/checkedc/checkedc/wiki/Legacy-Conversion-Tips).
 
 ### Runtime checking failures
 If bounds checking or other Checked C runtime checks fail, your program will execute an illegal instruction.  You can use C signal handling to catch the illegal instruction signal and have your program exit gracefully.  For example:
